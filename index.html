@@ -1,163 +1,1497 @@
-<!DOCTYPE html>
-<html lang="nl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%2772%20680%20230%20230%27%3E%3Crect%20x%3D%2772%27%20y%3D%27680%27%20width%3D%27230%27%20height%3D%27230%27%20rx%3D%2748%27%20fill%3D%27%232B2724%27/%3E%3Cpath%20transform%3D%27translate%28122.37%20776%29%20scale%281.1429%29%27%20fill%3D%27%23F8F5F1%27%20d%3D%27M1.43051e-06%2084V83.776H10.024V0.223999H1.43051e-06V-7.62939e-06H30.744V0.223999H20.72V83.776H38.024C42.4293%2083.776%2046.0133%2083.16%2048.776%2081.928C51.5387%2080.6587%2053.6667%2078.904%2055.16%2076.664C56.6533%2074.3867%2057.68%2071.736%2058.24%2068.712C58.8%2065.6507%2059.08%2062.3467%2059.08%2058.8H59.304V84H1.43051e-06Z%27/%3E%3Cg%20transform%3D%27translate%28126%20698%29%27%3E%3Cpath%20d%3D%27M6.61152%2045.0748C24.4154%2010.8482%2054.1711%202.36424%2085.4363%206.20312C116.702%2010.042%20143.521%2025.4725%20152.516%2062.9896C133.977%2047.8171%20118.997%2046.7364%20101.152%2056.6828C89.2203%2043.0803%2072.8433%2041.0695%2057.9758%2051.3815C43.0669%2037.4134%2028.2705%2034.838%206.61152%2045.0748Z%27%20fill%3D%27%23A74D32%27/%3E%3Cpath%20d%3D%27M82.5%206.77649V54.2118%27%20stroke%3D%27%23F8F5F1%27%20stroke-width%3D%272%27%20stroke-opacity%3D%27.8%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M82.5%2054.2118V103.153C82.5%20113.694%2077.25%20119.718%2066.75%20113.694%27%20stroke%3D%27%23F8F5F1%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20fill%3D%27none%27/%3E%3C/g%3E%3C/svg%3E"><title>L’ombrelle — Altijd droog, altijd dichtbij</title>
-<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f9f6f1;--bg2:#f4efe8;--ink:#2b2723;--mut:#6b625a;--line:#e6dfd5;--acc:#a74d32;--btn:#2b2723;--btnt:#f9f6f1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1b18;--bg2:#252120;--ink:#f1ebe2;--mut:#b3a99d;--line:#38322d;--acc:#d98b73;--btn:#f1ebe2;--btnt:#1e1b18;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1e1b18;--bg2:#252120;--ink:#f1ebe2;--mut:#b3a99d;--line:#38322d;--acc:#d98b73;--btn:#f1ebe2;--btnt:#1e1b18;color-scheme:dark}
-*,*:before,*:after{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Arimo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.serif{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;margin:0;line-height:1.08}
-h1{font-size:clamp(38px,8vw,84px)}h2{font-size:clamp(34px,6vw,56px)}h3{font-size:24px}
-em{color:var(--acc)}p{margin:0 0 1em;color:var(--mut)}a{color:inherit;text-decoration:none}
-.lab{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);margin-bottom:18px;display:block}
-.w{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.logo{display:inline-flex;align-items:center;color:var(--ink)}.lgo-h{width:172px;height:42.1px;display:block}.lgo-p{width:300px;max-width:100%;height:auto;aspect-ratio:556/144;display:block;color:var(--ink);margin-bottom:30px}.lgo-s{width:340px;max-width:100%;height:auto;aspect-ratio:510/230;display:block}.lgo-a{width:64px;height:64px;display:block;margin-bottom:22px}.stk{display:inline-block;margin-bottom:36px;max-width:100%}@media(max-width:760px){.lgo-h{width:140px;height:34.3px}}
-nav{display:flex;gap:34px}nav a,.lk{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);transition:color .2s}
-nav a:hover,nav a.on{color:var(--ink)}nav a.on{font-weight:500}
-.cart{position:relative;padding:8px;border:0;background:none;color:var(--ink);cursor:pointer}
-.cart b{position:absolute;top:0;right:-2px;background:var(--acc);color:#fff;font:500 10px/16px Arimo;min-width:16px;height:16px;border-radius:8px;text-align:center}
-@media(max-width:760px){.hd{height:auto;flex-wrap:wrap;padding:12px clamp(20px,4vw,40px) 6px}nav{order:3;width:100%;gap:22px;overflow-x:auto;padding-bottom:8px}.logo small{display:none}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--btn);color:var(--btnt);border:0;border-radius:999px;padding:20px 34px;font:400 12px Arimo;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:transform .15s,opacity .2s}
-.btn:hover{opacity:.88}.btn:active{transform:scale(.98)}.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.link{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);display:inline-block;padding:8px 0}
-sec,.sec{display:block;padding:clamp(56px,9vw,110px) 0;border-bottom:1px solid var(--line)}.alt{background:var(--bg2)}
-.hero{display:grid;grid-template-columns:1fr 1.25fr;gap:0;border-bottom:1px solid var(--line)}
-.hero .tx{padding:clamp(40px,7vw,90px) clamp(20px,4vw,40px);align-self:center;max-width:640px;margin-left:auto;width:100%}
-.hero .im{position:relative;min-height:520px;background-size:cover;background-position:center}
-.pill{position:absolute;left:24px;bottom:24px;background:var(--bg);border-radius:999px;padding:14px 24px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
-@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .tx{margin:0}.hero .im{min-height:420px;order:-1}}
-.dots{display:flex;gap:10px;align-items:center;margin-top:34px}.dots i{width:26px;height:26px;border-radius:50%;border:1px solid var(--line)}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}@media(max-width:860px){.grid4{grid-template-columns:repeat(2,1fr)}}
-.card{display:block;cursor:pointer}.card .ph{aspect-ratio:4/5;background-size:cover;background-position:center;border-radius:4px;transition:transform .5s}
-.card:hover .ph{transform:scale(1.015)}.card .ph{overflow:hidden}.card div.r{display:flex;justify-content:space-between;padding:14px 0;font:400 20px "Bodoni Moda",serif}
-.why{display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);margin-top:50px}.why div{padding:36px 28px;border-left:1px solid var(--line)}.why div:first-child{border:0}
-.why .n{color:var(--acc);font:400 15px "Bodoni Moda",serif}.why h3{margin:34px 0 10px;font-size:23px}.why p{font-size:15px;margin:0}
-@media(max-width:860px){.why{grid-template-columns:1fr}.why div{border-left:0;border-top:1px solid var(--line)}}
-.split{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}@media(max-width:860px){.split{grid-template-columns:1fr}}
-.ph2{aspect-ratio:1/1.1;border-radius:4px;background:linear-gradient(160deg,#cdbfae,#a99a88 55%,#8d7e6d);display:flex;align-items:flex-end;padding:22px;color:#f4eee6;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
-.quote{text-align:center;font:italic 400 clamp(34px,6vw,64px)/1.1 "Bodoni Moda",serif}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);gap:18px}@media(max-width:700px){.trust{grid-template-columns:1fr}}
-.prod{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,70px)}@media(max-width:860px){.prod{grid-template-columns:1fr}}
-.prod .ph{aspect-ratio:4/4.6;background-size:cover;background-position:center;border-radius:4px}
-.sw{display:flex;gap:14px;margin:14px 0 26px}.sw button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0;box-shadow:0 0 0 4px var(--bg) inset}
-.sw button.on{outline:1px solid var(--ink);outline-offset:3px}
-.qty{display:flex;align-items:center;border:1px solid var(--line);height:62px;border-radius:2px}.qty button{width:50px;height:100%;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer}.qty span{min-width:34px;text-align:center}
-.buy{display:flex;gap:14px;flex-wrap:wrap}.buy .btn{flex:1;min-width:230px}
-.price{font:400 28px "Bodoni Moda",serif;color:var(--ink);margin:18px 0 4px}
-.fld{margin-bottom:30px}.fld label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);display:block}
-.fld input,.fld textarea,.fld select{width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 0;font:300 17px Arimo;color:var(--ink);border-radius:0}
-.fld textarea{min-height:110px;resize:vertical}.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}@media(max-width:600px){.cols{grid-template-columns:1fr}}
-details{border-bottom:1px solid var(--line);padding:26px 0}summary{font:400 22px "Bodoni Moda",serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;color:var(--ink)}
-summary::-webkit-details-marker{display:none}summary:after{content:"⌄";color:var(--mut)}details[open] summary:after{content:"⌃"}details p{margin:14px 0 0}
-.row{display:grid;grid-template-columns:96px 1fr auto;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}.row .t{aspect-ratio:4/5;background-size:cover;background-position:center;border-radius:3px}
-.row h3{font-size:22px}.row small{color:var(--mut);display:block}.rm{background:none;border:0;color:var(--mut);font:300 13px Arimo;text-decoration:underline;cursor:pointer;padding:6px 0}
-.sum{display:flex;justify-content:space-between;padding:10px 0;color:var(--mut)}.sum.tot{color:var(--ink);font:400 26px "Bodoni Moda",serif;border-top:1px solid var(--line);margin-top:10px;padding-top:20px}
-.note{color:var(--acc);font-size:14px;min-height:22px}
-.ic{display:flex;align-items:center;gap:2px}.bn{background:var(--ink);color:var(--bg);text-align:center;font-size:13px;padding:8px 16px}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 36px}.pl{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:14px 24px;font:400 15px Arimo;cursor:pointer}.pl.on{background:var(--btn);color:var(--btnt)}
-.r2{display:grid;grid-template-columns:1fr auto auto;gap:22px;align-items:end;padding:18px 0;border-bottom:1px solid var(--line)}@media(max-width:600px){.r2{grid-template-columns:1fr 1fr}.r2>.fld{grid-column:1/-1}}
-.chk{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--ink);padding-bottom:14px}.chk input{width:20px;height:20px}
-.box{border:1px solid var(--line);padding:22px;border-radius:4px;margin-bottom:16px;color:var(--mut)}.box b{color:var(--ink);font-weight:500}.box .pl{margin-top:14px;padding:10px 20px;font-size:14px}
-footer{padding:80px 0 30px}.ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}@media(max-width:860px){.ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}}
-.ft a,.ft span.i{display:block;color:var(--mut);padding:6px 0}.ft a:hover{color:var(--ink)}.cp{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);margin-top:60px;padding-top:26px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
-#app{animation:in .5s ease both}@keyframes in{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
-</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script><script src="config.js"></script></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="gL" d="M1.43051e-06 84V83.776H10.024V0.223999H1.43051e-06V-7.62939e-06H30.744V0.223999H20.72V83.776H38.024C42.4293 83.776 46.0133 83.16 48.776 81.928C51.5387 80.6587 53.6667 78.904 55.16 76.664C56.6533 74.3867 57.68 71.736 58.24 68.712C58.8 65.6507 59.08 62.3467 59.08 58.8H59.304V84H1.43051e-06Z"/><path id="gO" d="M25.648 85.12C20.384 85.12 15.8293 83.888 11.984 81.424C8.17599 78.96 5.22666 75.6933 3.13599 71.624C1.04533 67.5547 -7.15256e-06 63.0933 -7.15256e-06 58.24C-7.15256e-06 53.3867 1.04533 48.9253 3.13599 44.856C5.22666 40.7867 8.17599 37.52 11.984 35.056C15.8293 32.592 20.384 31.36 25.648 31.36C30.912 31.36 35.4667 32.592 39.312 35.056C43.1573 37.52 46.1067 40.7867 48.16 44.856C50.2507 48.9253 51.296 53.3867 51.296 58.24C51.296 63.0933 50.2507 67.5547 48.16 71.624C46.1067 75.6933 43.1573 78.96 39.312 81.424C35.4667 83.888 30.912 85.12 25.648 85.12ZM25.648 84.896C28.7093 84.896 31.1547 84.0187 32.984 82.264C34.8507 80.5093 36.2507 78.2693 37.184 75.544C38.1173 72.7813 38.7333 69.8693 39.032 66.808C39.368 63.7093 39.536 60.8533 39.536 58.24C39.536 55.5893 39.368 52.7333 39.032 49.672C38.7333 46.6107 38.1173 43.7173 37.184 40.992C36.2507 38.2293 34.8507 35.9707 32.984 34.216C31.1547 32.4613 28.7093 31.584 25.648 31.584C22.5867 31.584 20.1227 32.4613 18.256 34.216C16.4267 35.9707 15.0453 38.2293 14.112 40.992C13.1787 43.7173 12.544 46.6107 12.208 49.672C11.9093 52.7333 11.76 55.5893 11.76 58.24C11.76 60.8533 11.9093 63.7093 12.208 66.808C12.544 69.8693 13.1787 72.7813 14.112 75.544C15.0453 78.2693 16.4267 80.5093 18.256 82.264C20.1227 84.0187 22.5867 84.896 25.648 84.896ZM76.8609 32.48V83.776H83.5809V84H60.0609V83.776H66.8369V32.704H60.0609V32.48H76.8609ZM108.837 48.272V83.776H115.557V84H92.0369V83.776H98.7569V49.504C98.7569 46.368 98.6635 43.456 98.4769 40.768C98.3275 38.08 97.8049 35.9147 96.9089 34.272C96.0502 32.6293 94.5755 31.808 92.4849 31.808C89.0502 31.808 86.2875 32.7413 84.1969 34.608C82.1435 36.4747 80.5755 38.8453 79.4929 41.72C78.4475 44.5573 77.7382 47.5253 77.3649 50.624C77.0289 53.7227 76.8609 56.5227 76.8609 59.024L76.6369 59.584C76.6369 56.9333 76.7862 54.0027 77.0849 50.792C77.4209 47.544 78.1302 44.4453 79.2129 41.496C80.3329 38.5467 82.0129 36.12 84.2529 34.216C86.5302 32.312 89.5915 31.36 93.4369 31.36C97.3569 31.36 100.437 32.088 102.677 33.544C104.917 35 106.504 37.016 107.437 39.592C108.37 42.1307 108.837 45.024 108.837 48.272ZM140.757 48.272V83.776H147.421V84H123.901V83.776H130.621V49.504C130.621 46.368 130.528 43.456 130.341 40.768C130.192 38.08 129.688 35.9147 128.829 34.272C127.97 32.6293 126.496 31.808 124.405 31.808C120.97 31.808 118.208 32.7413 116.117 34.608C114.064 36.4747 112.514 38.8453 111.469 41.72C110.424 44.5573 109.714 47.5253 109.341 50.624C109.005 53.7227 108.837 56.5227 108.837 59.024L108.613 59.584C108.613 56.9333 108.762 54.0027 109.061 50.792C109.397 47.544 110.106 44.4453 111.189 41.496C112.272 38.5467 113.933 36.12 116.173 34.216C118.45 32.312 121.512 31.36 125.357 31.36C129.277 31.36 132.357 32.088 134.597 33.544C136.837 35 138.424 37.016 139.357 39.592C140.29 42.1307 140.757 45.024 140.757 48.272ZM188.889 85.12C183.849 85.12 179.817 83.2347 176.793 79.464C173.806 75.6933 171.996 70.3733 171.361 63.504V84H154.561V83.776H161.337V0.223999H154.561V-7.62939e-06H171.361V52.976C171.996 46.0693 173.806 40.768 176.793 37.072C179.817 33.3387 183.849 31.472 188.889 31.472C192.958 31.472 196.804 32.536 200.425 34.664C204.046 36.792 206.977 39.8533 209.217 43.848C211.494 47.8427 212.633 52.64 212.633 58.24C212.633 63.84 211.494 68.656 209.217 72.688C206.977 76.6827 204.046 79.7627 200.425 81.928C196.804 84.056 192.958 85.12 188.889 85.12ZM187.153 84.336C190.289 84.336 192.865 83.216 194.881 80.976C196.897 78.6987 198.39 75.6 199.361 71.68C200.369 67.7227 200.873 63.2427 200.873 58.24C200.873 53.2373 200.369 48.776 199.361 44.856C198.39 40.936 196.897 37.856 194.881 35.616C192.865 33.376 190.289 32.256 187.153 32.256C184.241 32.256 181.59 33.2267 179.201 35.168C176.812 37.1093 174.908 40.0027 173.489 43.848C172.07 47.6933 171.361 52.4907 171.361 58.24C171.361 63.9893 172.07 68.8053 173.489 72.688C174.908 76.5333 176.812 79.4453 179.201 81.424C181.59 83.3653 184.241 84.336 187.153 84.336ZM237.965 59.024C237.965 55.5147 238.17 52.1173 238.581 48.832C238.992 45.5467 239.72 42.5973 240.765 39.984C241.81 37.3333 243.285 35.2427 245.189 33.712C247.093 32.144 249.52 31.36 252.469 31.36C254.56 31.36 256.352 31.7893 257.845 32.648C259.376 33.4693 260.552 34.5707 261.373 35.952C262.194 37.3333 262.605 38.8453 262.605 40.488C262.605 42.392 262.026 43.9973 260.869 45.304C259.749 46.6107 258.162 47.264 256.109 47.264C253.981 47.264 252.32 46.6853 251.125 45.528C249.968 44.3707 249.389 42.952 249.389 41.272C249.389 39.0693 250.098 37.408 251.517 36.288C252.936 35.168 254.448 34.608 256.053 34.608C257.285 34.608 258.386 34.888 259.357 35.448C260.365 35.9707 261.149 36.68 261.709 37.576C262.269 38.4347 262.549 39.4053 262.549 40.488H262.381C262.381 38.8827 261.97 37.408 261.149 36.064C260.365 34.72 259.226 33.6373 257.733 32.816C256.277 31.9947 254.522 31.584 252.469 31.584C249.52 31.584 247.112 32.368 245.245 33.936C243.378 35.504 241.922 37.6133 240.877 40.264C239.869 42.8773 239.16 45.8267 238.749 49.112C238.376 52.36 238.189 55.664 238.189 59.024H237.965ZM238.189 32.48V83.776H244.909V84H221.389V83.776H228.165V32.704H221.389V32.48H238.189ZM296.69 85.12C291.799 85.12 287.375 84.056 283.418 81.928C279.498 79.7627 276.38 76.6827 274.066 72.688C271.751 68.656 270.594 63.84 270.594 58.24C270.594 52.64 271.714 47.8427 273.954 43.848C276.231 39.816 279.311 36.736 283.194 34.608C287.076 32.4427 291.463 31.36 296.354 31.36C301.916 31.36 306.396 32.48 309.794 34.72C313.191 36.9227 315.655 39.816 317.186 43.4C318.754 46.984 319.538 50.8107 319.538 54.88H278.098V54.656H307.666C307.703 52.4533 307.591 50.0453 307.33 47.432C307.068 44.7813 306.546 42.2613 305.762 39.872C305.015 37.4453 303.876 35.4667 302.346 33.936C300.852 32.368 298.855 31.584 296.354 31.584C293.591 31.584 291.295 32.368 289.466 33.936C287.674 35.4667 286.255 37.5387 285.21 40.152C284.164 42.728 283.418 45.584 282.97 48.72C282.559 51.856 282.354 55.0293 282.354 58.24C282.354 61.4133 282.559 64.5867 282.97 67.76C283.418 70.896 284.183 73.752 285.266 76.328C286.386 78.8667 287.916 80.92 289.858 82.488C291.836 84.0187 294.356 84.784 297.418 84.784C303.242 84.784 308.02 83.1413 311.754 79.856C315.487 76.5707 318.044 72.6133 319.426 67.984H319.65C318.194 72.8373 315.562 76.9067 311.754 80.192C307.946 83.4773 302.924 85.12 296.69 85.12ZM346.96 -7.62939e-06V83.776H355.92V84H327.92V83.776H336.936V0.223999H327.92V-7.62939e-06H346.96ZM382.07 -7.62939e-06V83.776H391.03V84H363.03V83.776H372.046V0.223999H363.03V-7.62939e-06H382.07ZM425.971 85.12C421.08 85.12 416.656 84.056 412.699 81.928C408.779 79.7627 405.662 76.6827 403.347 72.688C401.032 68.656 399.875 63.84 399.875 58.24C399.875 52.64 400.995 47.8427 403.235 43.848C405.512 39.816 408.592 36.736 412.475 34.608C416.358 32.4427 420.744 31.36 425.635 31.36C431.198 31.36 435.678 32.48 439.075 34.72C442.472 36.9227 444.936 39.816 446.467 43.4C448.035 46.984 448.819 50.8107 448.819 54.88H407.379V54.656H436.947C436.984 52.4533 436.872 50.0453 436.611 47.432C436.35 44.7813 435.827 42.2613 435.043 39.872C434.296 37.4453 433.158 35.4667 431.627 33.936C430.134 32.368 428.136 31.584 425.635 31.584C422.872 31.584 420.576 32.368 418.747 33.936C416.955 35.4667 415.536 37.5387 414.491 40.152C413.446 42.728 412.699 45.584 412.251 48.72C411.84 51.856 411.635 55.0293 411.635 58.24C411.635 61.4133 411.84 64.5867 412.251 67.76C412.699 70.896 413.464 73.752 414.547 76.328C415.667 78.8667 417.198 80.92 419.139 82.488C421.118 84.0187 423.638 84.784 426.699 84.784C432.523 84.784 437.302 83.1413 441.035 79.856C444.768 76.5707 447.326 72.6133 448.707 67.984H448.931C447.475 72.8373 444.843 76.9067 441.035 80.192C437.227 83.4773 432.206 85.12 425.971 85.12Z"/><symbol id="umb" viewBox="0 0 92 72"><path d="M3.68642 25.3546C13.6134 6.10213 30.2045 1.32989 47.6372 3.48927C65.0699 5.64864 80.0238 14.3283 85.0391 35.4316C74.7021 26.8971 66.3497 26.2892 56.3996 31.8841C49.7471 24.2327 40.6157 23.1016 32.3259 28.9021C24.0131 21.0451 15.7629 19.5964 3.68642 25.3546Z" style="fill:var(--acc,#A74D32)"/><path d="M46 3.81177V30.4941" stroke="currentColor" stroke-opacity=".8" fill="none"/><path d="M46 30.4941V58.0235C46 63.9529 43.0727 67.3412 37.2182 63.9529" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></symbol><symbol id="umb-a" viewBox="0 0 165 128"><path d="M6.61152 45.0748C24.4154 10.8482 54.1711 2.36424 85.4363 6.20312C116.702 10.042 143.521 25.4725 152.516 62.9896C133.977 47.8171 118.997 46.7364 101.152 56.6828C89.2203 43.0803 72.8433 41.0695 57.9758 51.3815C43.0669 37.4134 28.2705 34.838 6.61152 45.0748Z" fill="#A74D32"/><path d="M82.5 6.77649V54.2118" stroke="#F8F5F1" stroke-width="2" stroke-opacity=".8" fill="none"/><path d="M82.5 54.2118V103.153C82.5 113.694 77.25 119.718 66.75 113.694" stroke="#F8F5F1" stroke-width="3" stroke-linecap="round" fill="none"/></symbol><symbol id="lg-h" viewBox="108 474 392 96"><use href="#gL" fill="currentColor" transform="translate(111.53 505.52) scale(.72)"/><use href="#gO" fill="currentColor" transform="translate(172.83 505.52) scale(.72)"/><use href="#umb" x="133" y="478" width="70" height="55"/></symbol><symbol id="lg-p" viewBox="106 222 556 144"><use href="#gL" fill="currentColor" transform="translate(112.07 262)"/><use href="#gO" fill="currentColor" transform="translate(205.32 258)"/><use href="#umb" x="142" y="226" width="92" height="72"/><path d="M112 356.5H497" stroke="currentColor"/><text x="505" y="362.15" font-family="Arimo,Arial,sans-serif" font-size="15" letter-spacing="4" style="fill:var(--acc,#A74D32)">PARAPLUS</text></symbol><symbol id="lg-s" viewBox="400 685 510 230"><rect x="401" y="686" width="508" height="228" rx="29" fill="#fff" stroke="#A74D32" stroke-width="2"/><use href="#gL" fill="#2B2724" transform="translate(453.48 776.5) scale(.6964)"/><use href="#gO" fill="#2B2724" transform="translate(514.71 776.5) scale(.6964)"/><use href="#umb" x="469" y="744" width="55" height="43" style="color:#2B2724;--acc:#A74D32"/><path d="M452 841.5H712" stroke="#2B2724"/><text x="722" y="846.12" font-family="Arimo,Arial,sans-serif" font-size="13" letter-spacing="3" fill="#A74D32">PARAPLUS</text></symbol><symbol id="lg-a" viewBox="72 680 230 230"><rect x="72" y="680" width="230" height="230" rx="48" fill="#2B2724"/><use href="#gL" fill="#F8F5F1" transform="translate(122.37 776) scale(1.1429)"/><use href="#umb-a" x="126" y="698" width="165" height="128"/></symbol></defs></svg>
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%2772%20680%20230%20230%27%3E%3Crect%20x%3D%2772%27%20y%3D%27680%27%20width%3D%27230%27%20height%3D%27230%27%20rx%3D%2748%27%20fill%3D%27%232B2724%27/%3E%3Cpath%20transform%3D%27translate%28122.37%20776%29%20scale%281.1429%29%27%20fill%3D%27%23F8F5F1%27%20d%3D%27M1.43051e-06%2084V83.776H10.024V0.223999H1.43051e-06V-7.62939e-06H30.744V0.223999H20.72V83.776H38.024C42.4293%2083.776%2046.0133%2083.16%2048.776%2081.928C51.5387%2080.6587%2053.6667%2078.904%2055.16%2076.664C56.6533%2074.3867%2057.68%2071.736%2058.24%2068.712C58.8%2065.6507%2059.08%2062.3467%2059.08%2058.8H59.304V84H1.43051e-06Z%27/%3E%3Cg%20transform%3D%27translate%28126%20698%29%27%3E%3Cpath%20d%3D%27M6.61152%2045.0748C24.4154%2010.8482%2054.1711%202.36424%2085.4363%206.20312C116.702%2010.042%20143.521%2025.4725%20152.516%2062.9896C133.977%2047.8171%20118.997%2046.7364%20101.152%2056.6828C89.2203%2043.0803%2072.8433%2041.0695%2057.9758%2051.3815C43.0669%2037.4134%2028.2705%2034.838%206.61152%2045.0748Z%27%20fill%3D%27%23A74D32%27/%3E%3Cpath%20d%3D%27M82.5%206.77649V54.2118%27%20stroke%3D%27%23F8F5F1%27%20stroke-width%3D%272%27%20stroke-opacity%3D%27.8%27%20fill%3D%27none%27/%3E%3Cpath%20d%3D%27M82.5%2054.2118V103.153C82.5%20113.694%2077.25%20119.718%2066.75%20113.694%27%20stroke%3D%27%23F8F5F1%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20fill%3D%27none%27/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <title>L’ombrelle — Altijd droog, altijd dichtbij</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f9f6f1;
+        --bg2: #f4efe8;
+        --ink: #2b2723;
+        --mut: #6b625a;
+        --line: #e6dfd5;
+        --acc: #a74d32;
+        --btn: #2b2723;
+        --btnt: #f9f6f1;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #1e1b18;
+          --bg2: #252120;
+          --ink: #f1ebe2;
+          --mut: #b3a99d;
+          --line: #38322d;
+          --acc: #d98b73;
+          --btn: #f1ebe2;
+          --btnt: #1e1b18;
+          color-scheme: dark;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #1e1b18;
+        --bg2: #252120;
+        --ink: #f1ebe2;
+        --mut: #b3a99d;
+        --line: #38322d;
+        --acc: #d98b73;
+        --btn: #f1ebe2;
+        --btnt: #1e1b18;
+        color-scheme: dark;
+      }
+      *,
+      *:before,
+      *:after {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          300 16px/1.7 Arimo,
+          system-ui,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,
+      h2,
+      h3,
+      .serif {
+        font-family: "Bodoni Moda", Georgia, serif;
+        font-weight: 400;
+        margin: 0;
+        line-height: 1.08;
+      }
+      h1 {
+        font-size: clamp(38px, 8vw, 84px);
+      }
+      h2 {
+        font-size: clamp(34px, 6vw, 56px);
+      }
+      h3 {
+        font-size: 24px;
+      }
+      em {
+        color: var(--acc);
+      }
+      p {
+        margin: 0 0 1em;
+        color: var(--mut);
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .lab {
+        font-size: 12px;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: var(--mut);
+        margin-bottom: 18px;
+        display: block;
+      }
+      .w {
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 0 clamp(20px, 4vw, 40px);
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line);
+      }
+      .hd {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 68px;
+        gap: 16px;
+      }
+      .logo {
+        display: inline-flex;
+        align-items: center;
+        color: var(--ink);
+      }
+      .lgo-h {
+        width: 172px;
+        height: 42.1px;
+        display: block;
+      }
+      .lgo-p {
+        width: 300px;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 556/144;
+        display: block;
+        color: var(--ink);
+        margin-bottom: 30px;
+      }
+      .lgo-s {
+        width: 340px;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 510/230;
+        display: block;
+      }
+      .lgo-a {
+        width: 64px;
+        height: 64px;
+        display: block;
+        margin-bottom: 22px;
+      }
+      .stk {
+        display: inline-block;
+        margin-bottom: 36px;
+        max-width: 100%;
+      }
+      @media (max-width: 760px) {
+        .lgo-h {
+          width: 140px;
+          height: 34.3px;
+        }
+      }
+      nav {
+        display: flex;
+        gap: 34px;
+      }
+      nav a,
+      .lk {
+        font-size: 12px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--mut);
+        transition: color 0.2s;
+      }
+      nav a:hover,
+      nav a.on {
+        color: var(--ink);
+      }
+      nav a.on {
+        font-weight: 500;
+      }
+      .cart {
+        position: relative;
+        padding: 8px;
+        border: 0;
+        background: none;
+        color: var(--ink);
+        cursor: pointer;
+      }
+      .cart b {
+        position: absolute;
+        top: 0;
+        right: -2px;
+        background: var(--acc);
+        color: #fff;
+        font: 500 10px/16px Arimo;
+        min-width: 16px;
+        height: 16px;
+        border-radius: 8px;
+        text-align: center;
+      }
+      @media (max-width: 760px) {
+        .hd {
+          height: auto;
+          flex-wrap: wrap;
+          padding: 12px clamp(20px, 4vw, 40px) 6px;
+        }
+        nav {
+          order: 3;
+          width: 100%;
+          gap: 22px;
+          overflow-x: auto;
+          padding-bottom: 8px;
+        }
+        .logo small {
+          display: none;
+        }
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        background: var(--btn);
+        color: var(--btnt);
+        border: 0;
+        border-radius: 999px;
+        padding: 20px 34px;
+        font: 400 12px Arimo;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition:
+          transform 0.15s,
+          opacity 0.2s;
+      }
+      .btn:hover {
+        opacity: 0.88;
+      }
+      .btn:active {
+        transform: scale(0.98);
+      }
+      .btn:focus-visible,
+      a:focus-visible,
+      input:focus-visible,
+      textarea:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--acc);
+        outline-offset: 3px;
+      }
+      .link {
+        font-size: 12px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--ink);
+        display: inline-block;
+        padding: 8px 0;
+      }
+      sec,
+      .sec {
+        display: block;
+        padding: clamp(56px, 9vw, 110px) 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .alt {
+        background: var(--bg2);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 1.25fr;
+        gap: 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .hero .tx {
+        padding: clamp(40px, 7vw, 90px) clamp(20px, 4vw, 40px);
+        align-self: center;
+        max-width: 640px;
+        margin-left: auto;
+        width: 100%;
+      }
+      .hero .im {
+        position: relative;
+        min-height: 520px;
+        background-size: cover;
+        background-position: center;
+      }
+      .pill {
+        position: absolute;
+        left: 24px;
+        bottom: 24px;
+        background: var(--bg);
+        border-radius: 999px;
+        padding: 14px 24px;
+        font-size: 12px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--ink);
+      }
+      @media (max-width: 860px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .hero .tx {
+          margin: 0;
+        }
+        .hero .im {
+          min-height: 420px;
+          order: -1;
+        }
+      }
+      .dots {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin-top: 34px;
+      }
+      .dots i {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: 1px solid var(--line);
+      }
+      .grid4 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+      @media (max-width: 860px) {
+        .grid4 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .card {
+        display: block;
+        cursor: pointer;
+      }
+      .card .ph {
+        aspect-ratio: 4/5;
+        background-size: cover;
+        background-position: center;
+        border-radius: 4px;
+        transition: transform 0.5s;
+      }
+      .card:hover .ph {
+        transform: scale(1.015);
+      }
+      .card .ph {
+        overflow: hidden;
+      }
+      .card div.r {
+        display: flex;
+        justify-content: space-between;
+        padding: 14px 0;
+        font:
+          400 20px "Bodoni Moda",
+          serif;
+      }
+      .why {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background: var(--bg);
+        margin-top: 50px;
+      }
+      .why div {
+        padding: 36px 28px;
+        border-left: 1px solid var(--line);
+      }
+      .why div:first-child {
+        border: 0;
+      }
+      .why .n {
+        color: var(--acc);
+        font:
+          400 15px "Bodoni Moda",
+          serif;
+      }
+      .why h3 {
+        margin: 34px 0 10px;
+        font-size: 23px;
+      }
+      .why p {
+        font-size: 15px;
+        margin: 0;
+      }
+      @media (max-width: 860px) {
+        .why {
+          grid-template-columns: 1fr;
+        }
+        .why div {
+          border-left: 0;
+          border-top: 1px solid var(--line);
+        }
+      }
+      .split {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: clamp(30px, 6vw, 90px);
+        align-items: center;
+      }
+      @media (max-width: 860px) {
+        .split {
+          grid-template-columns: 1fr;
+        }
+      }
+      .ph2 {
+        aspect-ratio: 1/1.1;
+        border-radius: 4px;
+        background: linear-gradient(160deg, #cdbfae, #a99a88 55%, #8d7e6d);
+        display: flex;
+        align-items: flex-end;
+        padding: 22px;
+        color: #f4eee6;
+        font-size: 12px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+      .quote {
+        text-align: center;
+        font:
+          italic 400 clamp(34px, 6vw, 64px)/1.1 "Bodoni Moda",
+          serif;
+      }
+      .trust {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        text-align: center;
+        font-size: 12px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--mut);
+        gap: 18px;
+      }
+      @media (max-width: 700px) {
+        .trust {
+          grid-template-columns: 1fr;
+        }
+      }
+      .prod {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: clamp(24px, 5vw, 70px);
+      }
+      @media (max-width: 860px) {
+        .prod {
+          grid-template-columns: 1fr;
+        }
+      }
+      .prod .ph {
+        aspect-ratio: 4/4.6;
+        background-size: cover;
+        background-position: center;
+        border-radius: 4px;
+      }
+      .sw {
+        display: flex;
+        gap: 14px;
+        margin: 14px 0 26px;
+      }
+      .sw button {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        border: 1px solid var(--line);
+        cursor: pointer;
+        padding: 0;
+        box-shadow: 0 0 0 4px var(--bg) inset;
+      }
+      .sw button.on {
+        outline: 1px solid var(--ink);
+        outline-offset: 3px;
+      }
+      .qty {
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--line);
+        height: 62px;
+        border-radius: 2px;
+      }
+      .qty button {
+        width: 50px;
+        height: 100%;
+        border: 0;
+        background: none;
+        color: var(--ink);
+        font-size: 20px;
+        cursor: pointer;
+      }
+      .qty span {
+        min-width: 34px;
+        text-align: center;
+      }
+      .buy {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .buy .btn {
+        flex: 1;
+        min-width: 230px;
+      }
+      .price {
+        font:
+          400 28px "Bodoni Moda",
+          serif;
+        color: var(--ink);
+        margin: 18px 0 4px;
+      }
+      .fld {
+        margin-bottom: 30px;
+      }
+      .fld label {
+        font-size: 12px;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: var(--mut);
+        display: block;
+      }
+      .fld input,
+      .fld textarea,
+      .fld select {
+        width: 100%;
+        background: none;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+        padding: 14px 0;
+        font: 300 17px Arimo;
+        color: var(--ink);
+        border-radius: 0;
+      }
+      .fld textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 30px;
+      }
+      @media (max-width: 600px) {
+        .cols {
+          grid-template-columns: 1fr;
+        }
+      }
+      details {
+        border-bottom: 1px solid var(--line);
+        padding: 26px 0;
+      }
+      summary {
+        font:
+          400 22px "Bodoni Moda",
+          serif;
+        cursor: pointer;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        color: var(--ink);
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary:after {
+        content: "⌄";
+        color: var(--mut);
+      }
+      details[open] summary:after {
+        content: "⌃";
+      }
+      details p {
+        margin: 14px 0 0;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 96px 1fr auto;
+        gap: 20px;
+        align-items: center;
+        padding: 22px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .row .t {
+        aspect-ratio: 4/5;
+        background-size: cover;
+        background-position: center;
+        border-radius: 3px;
+      }
+      .row h3 {
+        font-size: 22px;
+      }
+      .row small {
+        color: var(--mut);
+        display: block;
+      }
+      .rm {
+        background: none;
+        border: 0;
+        color: var(--mut);
+        font: 300 13px Arimo;
+        text-decoration: underline;
+        cursor: pointer;
+        padding: 6px 0;
+      }
+      .sum {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        color: var(--mut);
+      }
+      .sum.tot {
+        color: var(--ink);
+        font:
+          400 26px "Bodoni Moda",
+          serif;
+        border-top: 1px solid var(--line);
+        margin-top: 10px;
+        padding-top: 20px;
+      }
+      .note {
+        color: var(--acc);
+        font-size: 14px;
+        min-height: 22px;
+      }
+      .ic {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+      }
+      .bn {
+        background: var(--ink);
+        color: var(--bg);
+        text-align: center;
+        font-size: 13px;
+        padding: 8px 16px;
+      }
+      .tabs {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 26px 0 36px;
+      }
+      .pl {
+        border: 1px solid var(--line);
+        background: none;
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 14px 24px;
+        font: 400 15px Arimo;
+        cursor: pointer;
+      }
+      .pl.on {
+        background: var(--btn);
+        color: var(--btnt);
+      }
+      .r2 {
+        display: grid;
+        grid-template-columns: 1fr auto auto;
+        gap: 22px;
+        align-items: end;
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      @media (max-width: 600px) {
+        .r2 {
+          grid-template-columns: 1fr 1fr;
+        }
+        .r2 > .fld {
+          grid-column: 1/-1;
+        }
+      }
+      .chk {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        font-size: 15px;
+        color: var(--ink);
+        padding-bottom: 14px;
+      }
+      .chk input {
+        width: 20px;
+        height: 20px;
+      }
+      .box {
+        border: 1px solid var(--line);
+        padding: 22px;
+        border-radius: 4px;
+        margin-bottom: 16px;
+        color: var(--mut);
+      }
+      .box b {
+        color: var(--ink);
+        font-weight: 500;
+      }
+      .box .pl {
+        margin-top: 14px;
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+      footer {
+        padding: 80px 0 30px;
+      }
+      .ft {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr 1fr 1fr;
+        gap: 34px;
+      }
+      @media (max-width: 860px) {
+        .ft {
+          grid-template-columns: 1fr 1fr;
+        }
+        .ft > div:first-child {
+          grid-column: 1/-1;
+        }
+      }
+      .ft a,
+      .ft span.i {
+        display: block;
+        color: var(--mut);
+        padding: 6px 0;
+      }
+      .ft a:hover {
+        color: var(--ink);
+      }
+      .cp {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        border-top: 1px solid var(--line);
+        margin-top: 60px;
+        padding-top: 26px;
+        font-size: 12px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--mut);
+      }
+      #app {
+        animation: in 0.5s ease both;
+      }
+      @keyframes in {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="config.js"></script>
+  </head>
+  <body>
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <path
+          id="gL"
+          d="M1.43051e-06 84V83.776H10.024V0.223999H1.43051e-06V-7.62939e-06H30.744V0.223999H20.72V83.776H38.024C42.4293 83.776 46.0133 83.16 48.776 81.928C51.5387 80.6587 53.6667 78.904 55.16 76.664C56.6533 74.3867 57.68 71.736 58.24 68.712C58.8 65.6507 59.08 62.3467 59.08 58.8H59.304V84H1.43051e-06Z"
+        />
+        <path
+          id="gO"
+          d="M25.648 85.12C20.384 85.12 15.8293 83.888 11.984 81.424C8.17599 78.96 5.22666 75.6933 3.13599 71.624C1.04533 67.5547 -7.15256e-06 63.0933 -7.15256e-06 58.24C-7.15256e-06 53.3867 1.04533 48.9253 3.13599 44.856C5.22666 40.7867 8.17599 37.52 11.984 35.056C15.8293 32.592 20.384 31.36 25.648 31.36C30.912 31.36 35.4667 32.592 39.312 35.056C43.1573 37.52 46.1067 40.7867 48.16 44.856C50.2507 48.9253 51.296 53.3867 51.296 58.24C51.296 63.0933 50.2507 67.5547 48.16 71.624C46.1067 75.6933 43.1573 78.96 39.312 81.424C35.4667 83.888 30.912 85.12 25.648 85.12ZM25.648 84.896C28.7093 84.896 31.1547 84.0187 32.984 82.264C34.8507 80.5093 36.2507 78.2693 37.184 75.544C38.1173 72.7813 38.7333 69.8693 39.032 66.808C39.368 63.7093 39.536 60.8533 39.536 58.24C39.536 55.5893 39.368 52.7333 39.032 49.672C38.7333 46.6107 38.1173 43.7173 37.184 40.992C36.2507 38.2293 34.8507 35.9707 32.984 34.216C31.1547 32.4613 28.7093 31.584 25.648 31.584C22.5867 31.584 20.1227 32.4613 18.256 34.216C16.4267 35.9707 15.0453 38.2293 14.112 40.992C13.1787 43.7173 12.544 46.6107 12.208 49.672C11.9093 52.7333 11.76 55.5893 11.76 58.24C11.76 60.8533 11.9093 63.7093 12.208 66.808C12.544 69.8693 13.1787 72.7813 14.112 75.544C15.0453 78.2693 16.4267 80.5093 18.256 82.264C20.1227 84.0187 22.5867 84.896 25.648 84.896ZM76.8609 32.48V83.776H83.5809V84H60.0609V83.776H66.8369V32.704H60.0609V32.48H76.8609ZM108.837 48.272V83.776H115.557V84H92.0369V83.776H98.7569V49.504C98.7569 46.368 98.6635 43.456 98.4769 40.768C98.3275 38.08 97.8049 35.9147 96.9089 34.272C96.0502 32.6293 94.5755 31.808 92.4849 31.808C89.0502 31.808 86.2875 32.7413 84.1969 34.608C82.1435 36.4747 80.5755 38.8453 79.4929 41.72C78.4475 44.5573 77.7382 47.5253 77.3649 50.624C77.0289 53.7227 76.8609 56.5227 76.8609 59.024L76.6369 59.584C76.6369 56.9333 76.7862 54.0027 77.0849 50.792C77.4209 47.544 78.1302 44.4453 79.2129 41.496C80.3329 38.5467 82.0129 36.12 84.2529 34.216C86.5302 32.312 89.5915 31.36 93.4369 31.36C97.3569 31.36 100.437 32.088 102.677 33.544C104.917 35 106.504 37.016 107.437 39.592C108.37 42.1307 108.837 45.024 108.837 48.272ZM140.757 48.272V83.776H147.421V84H123.901V83.776H130.621V49.504C130.621 46.368 130.528 43.456 130.341 40.768C130.192 38.08 129.688 35.9147 128.829 34.272C127.97 32.6293 126.496 31.808 124.405 31.808C120.97 31.808 118.208 32.7413 116.117 34.608C114.064 36.4747 112.514 38.8453 111.469 41.72C110.424 44.5573 109.714 47.5253 109.341 50.624C109.005 53.7227 108.837 56.5227 108.837 59.024L108.613 59.584C108.613 56.9333 108.762 54.0027 109.061 50.792C109.397 47.544 110.106 44.4453 111.189 41.496C112.272 38.5467 113.933 36.12 116.173 34.216C118.45 32.312 121.512 31.36 125.357 31.36C129.277 31.36 132.357 32.088 134.597 33.544C136.837 35 138.424 37.016 139.357 39.592C140.29 42.1307 140.757 45.024 140.757 48.272ZM188.889 85.12C183.849 85.12 179.817 83.2347 176.793 79.464C173.806 75.6933 171.996 70.3733 171.361 63.504V84H154.561V83.776H161.337V0.223999H154.561V-7.62939e-06H171.361V52.976C171.996 46.0693 173.806 40.768 176.793 37.072C179.817 33.3387 183.849 31.472 188.889 31.472C192.958 31.472 196.804 32.536 200.425 34.664C204.046 36.792 206.977 39.8533 209.217 43.848C211.494 47.8427 212.633 52.64 212.633 58.24C212.633 63.84 211.494 68.656 209.217 72.688C206.977 76.6827 204.046 79.7627 200.425 81.928C196.804 84.056 192.958 85.12 188.889 85.12ZM187.153 84.336C190.289 84.336 192.865 83.216 194.881 80.976C196.897 78.6987 198.39 75.6 199.361 71.68C200.369 67.7227 200.873 63.2427 200.873 58.24C200.873 53.2373 200.369 48.776 199.361 44.856C198.39 40.936 196.897 37.856 194.881 35.616C192.865 33.376 190.289 32.256 187.153 32.256C184.241 32.256 181.59 33.2267 179.201 35.168C176.812 37.1093 174.908 40.0027 173.489 43.848C172.07 47.6933 171.361 52.4907 171.361 58.24C171.361 63.9893 172.07 68.8053 173.489 72.688C174.908 76.5333 176.812 79.4453 179.201 81.424C181.59 83.3653 184.241 84.336 187.153 84.336ZM237.965 59.024C237.965 55.5147 238.17 52.1173 238.581 48.832C238.992 45.5467 239.72 42.5973 240.765 39.984C241.81 37.3333 243.285 35.2427 245.189 33.712C247.093 32.144 249.52 31.36 252.469 31.36C254.56 31.36 256.352 31.7893 257.845 32.648C259.376 33.4693 260.552 34.5707 261.373 35.952C262.194 37.3333 262.605 38.8453 262.605 40.488C262.605 42.392 262.026 43.9973 260.869 45.304C259.749 46.6107 258.162 47.264 256.109 47.264C253.981 47.264 252.32 46.6853 251.125 45.528C249.968 44.3707 249.389 42.952 249.389 41.272C249.389 39.0693 250.098 37.408 251.517 36.288C252.936 35.168 254.448 34.608 256.053 34.608C257.285 34.608 258.386 34.888 259.357 35.448C260.365 35.9707 261.149 36.68 261.709 37.576C262.269 38.4347 262.549 39.4053 262.549 40.488H262.381C262.381 38.8827 261.97 37.408 261.149 36.064C260.365 34.72 259.226 33.6373 257.733 32.816C256.277 31.9947 254.522 31.584 252.469 31.584C249.52 31.584 247.112 32.368 245.245 33.936C243.378 35.504 241.922 37.6133 240.877 40.264C239.869 42.8773 239.16 45.8267 238.749 49.112C238.376 52.36 238.189 55.664 238.189 59.024H237.965ZM238.189 32.48V83.776H244.909V84H221.389V83.776H228.165V32.704H221.389V32.48H238.189ZM296.69 85.12C291.799 85.12 287.375 84.056 283.418 81.928C279.498 79.7627 276.38 76.6827 274.066 72.688C271.751 68.656 270.594 63.84 270.594 58.24C270.594 52.64 271.714 47.8427 273.954 43.848C276.231 39.816 279.311 36.736 283.194 34.608C287.076 32.4427 291.463 31.36 296.354 31.36C301.916 31.36 306.396 32.48 309.794 34.72C313.191 36.9227 315.655 39.816 317.186 43.4C318.754 46.984 319.538 50.8107 319.538 54.88H278.098V54.656H307.666C307.703 52.4533 307.591 50.0453 307.33 47.432C307.068 44.7813 306.546 42.2613 305.762 39.872C305.015 37.4453 303.876 35.4667 302.346 33.936C300.852 32.368 298.855 31.584 296.354 31.584C293.591 31.584 291.295 32.368 289.466 33.936C287.674 35.4667 286.255 37.5387 285.21 40.152C284.164 42.728 283.418 45.584 282.97 48.72C282.559 51.856 282.354 55.0293 282.354 58.24C282.354 61.4133 282.559 64.5867 282.97 67.76C283.418 70.896 284.183 73.752 285.266 76.328C286.386 78.8667 287.916 80.92 289.858 82.488C291.836 84.0187 294.356 84.784 297.418 84.784C303.242 84.784 308.02 83.1413 311.754 79.856C315.487 76.5707 318.044 72.6133 319.426 67.984H319.65C318.194 72.8373 315.562 76.9067 311.754 80.192C307.946 83.4773 302.924 85.12 296.69 85.12ZM346.96 -7.62939e-06V83.776H355.92V84H327.92V83.776H336.936V0.223999H327.92V-7.62939e-06H346.96ZM382.07 -7.62939e-06V83.776H391.03V84H363.03V83.776H372.046V0.223999H363.03V-7.62939e-06H382.07ZM425.971 85.12C421.08 85.12 416.656 84.056 412.699 81.928C408.779 79.7627 405.662 76.6827 403.347 72.688C401.032 68.656 399.875 63.84 399.875 58.24C399.875 52.64 400.995 47.8427 403.235 43.848C405.512 39.816 408.592 36.736 412.475 34.608C416.358 32.4427 420.744 31.36 425.635 31.36C431.198 31.36 435.678 32.48 439.075 34.72C442.472 36.9227 444.936 39.816 446.467 43.4C448.035 46.984 448.819 50.8107 448.819 54.88H407.379V54.656H436.947C436.984 52.4533 436.872 50.0453 436.611 47.432C436.35 44.7813 435.827 42.2613 435.043 39.872C434.296 37.4453 433.158 35.4667 431.627 33.936C430.134 32.368 428.136 31.584 425.635 31.584C422.872 31.584 420.576 32.368 418.747 33.936C416.955 35.4667 415.536 37.5387 414.491 40.152C413.446 42.728 412.699 45.584 412.251 48.72C411.84 51.856 411.635 55.0293 411.635 58.24C411.635 61.4133 411.84 64.5867 412.251 67.76C412.699 70.896 413.464 73.752 414.547 76.328C415.667 78.8667 417.198 80.92 419.139 82.488C421.118 84.0187 423.638 84.784 426.699 84.784C432.523 84.784 437.302 83.1413 441.035 79.856C444.768 76.5707 447.326 72.6133 448.707 67.984H448.931C447.475 72.8373 444.843 76.9067 441.035 80.192C437.227 83.4773 432.206 85.12 425.971 85.12Z"
+        />
+        <symbol id="umb" viewBox="0 0 92 72">
+          <path
+            d="M3.68642 25.3546C13.6134 6.10213 30.2045 1.32989 47.6372 3.48927C65.0699 5.64864 80.0238 14.3283 85.0391 35.4316C74.7021 26.8971 66.3497 26.2892 56.3996 31.8841C49.7471 24.2327 40.6157 23.1016 32.3259 28.9021C24.0131 21.0451 15.7629 19.5964 3.68642 25.3546Z"
+            style="fill: var(--acc, #a74d32)"
+          />
+          <path
+            d="M46 3.81177V30.4941"
+            stroke="currentColor"
+            stroke-opacity=".8"
+            fill="none"
+          />
+          <path
+            d="M46 30.4941V58.0235C46 63.9529 43.0727 67.3412 37.2182 63.9529"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            fill="none"
+          />
+        </symbol>
+        <symbol id="umb-a" viewBox="0 0 165 128">
+          <path
+            d="M6.61152 45.0748C24.4154 10.8482 54.1711 2.36424 85.4363 6.20312C116.702 10.042 143.521 25.4725 152.516 62.9896C133.977 47.8171 118.997 46.7364 101.152 56.6828C89.2203 43.0803 72.8433 41.0695 57.9758 51.3815C43.0669 37.4134 28.2705 34.838 6.61152 45.0748Z"
+            fill="#A74D32"
+          />
+          <path
+            d="M82.5 6.77649V54.2118"
+            stroke="#F8F5F1"
+            stroke-width="2"
+            stroke-opacity=".8"
+            fill="none"
+          />
+          <path
+            d="M82.5 54.2118V103.153C82.5 113.694 77.25 119.718 66.75 113.694"
+            stroke="#F8F5F1"
+            stroke-width="3"
+            stroke-linecap="round"
+            fill="none"
+          />
+        </symbol>
+        <symbol id="lg-h" viewBox="108 474 392 96">
+          <use
+            href="#gL"
+            fill="currentColor"
+            transform="translate(111.53 505.52) scale(.72)"
+          />
+          <use
+            href="#gO"
+            fill="currentColor"
+            transform="translate(172.83 505.52) scale(.72)"
+          />
+          <use href="#umb" x="133" y="478" width="70" height="55" />
+        </symbol>
+        <symbol id="lg-p" viewBox="106 222 556 144">
+          <use
+            href="#gL"
+            fill="currentColor"
+            transform="translate(112.07 262)"
+          />
+          <use
+            href="#gO"
+            fill="currentColor"
+            transform="translate(205.32 258)"
+          />
+          <use href="#umb" x="142" y="226" width="92" height="72" />
+          <path d="M112 356.5H497" stroke="currentColor" />
+          <text
+            x="505"
+            y="362.15"
+            font-family="Arimo,Arial,sans-serif"
+            font-size="15"
+            letter-spacing="4"
+            style="fill: var(--acc, #a74d32)"
+          >
+            PARAPLUS
+          </text>
+        </symbol>
+        <symbol id="lg-s" viewBox="400 685 510 230">
+          <rect
+            x="401"
+            y="686"
+            width="508"
+            height="228"
+            rx="29"
+            fill="#fff"
+            stroke="#A74D32"
+            stroke-width="2"
+          />
+          <use
+            href="#gL"
+            fill="#2B2724"
+            transform="translate(453.48 776.5) scale(.6964)"
+          />
+          <use
+            href="#gO"
+            fill="#2B2724"
+            transform="translate(514.71 776.5) scale(.6964)"
+          />
+          <use
+            href="#umb"
+            x="469"
+            y="744"
+            width="55"
+            height="43"
+            style="color: #2b2724; --acc: #a74d32"
+          />
+          <path d="M452 841.5H712" stroke="#2B2724" />
+          <text
+            x="722"
+            y="846.12"
+            font-family="Arimo,Arial,sans-serif"
+            font-size="13"
+            letter-spacing="3"
+            fill="#A74D32"
+          >
+            PARAPLUS
+          </text>
+        </symbol>
+        <symbol id="lg-a" viewBox="72 680 230 230">
+          <rect
+            x="72"
+            y="680"
+            width="230"
+            height="230"
+            rx="48"
+            fill="#2B2724"
+          />
+          <use
+            href="#gL"
+            fill="#F8F5F1"
+            transform="translate(122.37 776) scale(1.1429)"
+          />
+          <use href="#umb-a" x="126" y="698" width="165" height="128" />
+        </symbol>
+      </defs>
+    </svg>
 
-<header><div class="bn" id="bn" hidden></div><div class="w hd"><a class="logo" href="#home" aria-label="L’ombrelle, naar home"><svg class="lgo-h" role="img" aria-label="L’ombrelle"><use href="#lg-h"/></svg></a>
-<nav id="nav"><a href="#home" data-r="home">Home</a><a href="#shop" data-r="shop">Shop</a><a href="#over-ons" data-r="over-ons">Over ons</a><a href="#contact" data-r="contact">Contact</a></nav>
-<div class="ic"><button class="cart" id="th" aria-label="Wissel tussen donkere en lichte modus" onclick="tgl()"></button><button class="cart" aria-label="Winkelwagen" onclick="location.hash='winkelwagen'"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><b id="cnt" hidden>0</b></button></div></div></header>
-<main id="app"></main><div id="toast" role="status" style="position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:14px 26px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:50"></div>
-<footer><div class="w"><div class="ft"><div><svg class="lgo-p" role="img" aria-label="L’ombrelle paraplus"><use href="#lg-p"/></svg><p style="margin-top:20px;max-width:380px">Pocketparaplu’s die je overal mee naartoe neemt. Klein, praktisch en altijd elegant, voor wie de regen met stijl tegemoet gaat.</p><span class="lab">Gratis verzending · NL &amp; BE</span></div>
-<div><span class="lab">Shop</span><a href="#shop">De collectie</a><a href="#product">Pocketparaplu</a><a href="#winkelwagen">Winkelwagen</a></div>
-<div><span class="lab">Informatie</span><a href="#over-ons">Over ons</a><a href="#service">Verzending &amp; retour</a><a href="#contact">Contact</a></div>
-<div><span class="lab">Contact</span><a href="#contact">bonjour@lombrelle.com</a><span class="i">Verzonden binnen 1–2 werkdagen</span><span class="i">Compact en altijd bij de hand</span></div></div>
-<div class="cp"><span>© 2026 L’ombrelle · <a href="#admin" style="display:inline">Beheer</a></span><span>Altijd droog, altijd dichtbij</span></div></div></footer>
-<script>
-const P=[{id:'creme',n:'Crème',c:'#efe6d8',i:'img/creme.jpg'},{id:'sable',n:'Sable',c:'#d9c4a1',i:'img/sable.jpg'},{id:'rose',n:'Rose poudré',c:'#e8c9c9',i:'img/rose.jpg'},{id:'beurre',n:'Beurre',c:'#f1dc94',i:'img/beurre.jpg'}];
-const $=s=>document.querySelector(s),eur=n=>'€'+n.toFixed(2).replace('.',',');
-let PR=15,sel='creme',q=1,done=null,sb=null,authed=false,adm=false,cfg={},tab='p',ords=[],msgs=[];
-const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let cart=ld('lo_cart',{});
-const cnt=()=>Object.values(cart).reduce((a,b)=>a+b,0);
-function badge(){const n=cnt(),b=$('#cnt');b.hidden=!n;b.textContent=n}
-P.forEach(p=>p.b=p.n);
-const LG2='<svg class="lgo-s" role="img" aria-label="L’ombrelle paraplus"><use href="#lg-s"/></svg>';
-const pd=id=>P.find(p=>p.id===id),V=()=>P.filter(p=>!p.off),loc=()=>(location.hash||'#home').slice(1);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function apply(){const b=$('#bn');b.hidden=!cfg.banner;b.textContent=cfg.banner||''}
-function flash(t){const e=$('#toast');e.textContent=t;e.style.opacity=1;clearTimeout(flash.t);flash.t=setTimeout(()=>e.style.opacity=0,3200)}
-const bg=i=>`style="background:url('${i}') center/cover ${(P.find(p=>p.i===i)||{}).c||'#e6dfd5'}"`;
-const head=(l,t,s)=>`<section class="sec"><div class="w"><span class="lab">${l}</span><h1>${t}</h1>${s?`<p style="max-width:560px;margin-top:30px;font-size:18px">${s}</p>`:''}</div></section>`;
-const R={
-home:()=>`<section class="hero"><div class="tx"><span class="lab" style="display:flex;gap:16px;align-items:center"><i style="width:60px;height:1px;background:var(--acc)"></i>Pocketparaplu’s · altijd bij de hand</span><h1>Altijd droog,<br>altijd <em style="font-style:italic">dichtbij.</em></h1><p style="font-size:18px;margin:30px 0 36px;max-width:440px">${esc(cfg.hero??'Jouw stijlvolle bescherming tegen de regen. Klein, praktisch en altijd elegant.')}</p><a class="btn" href="#product">Shop nu — ${eur(PR)} →</a> <a class="link" style="margin-left:24px" href="#over-ons">Ons verhaal</a><div class="dots">${V().map(p=>`<i style="background:${p.c}"></i>`).join('')}<span class="lab" style="margin:0 0 0 8px">Vier pasteltinten</span></div></div><div class="im" ${bg(P[3].i)}><span class="pill">${eur(PR)} · Gratis verzending</span></div></section>
+    <header>
+      <div class="bn" id="bn" hidden></div>
+      <div class="w hd">
+        <a class="logo" href="#home" aria-label="L’ombrelle, naar home"
+          ><svg class="lgo-h" role="img" aria-label="L’ombrelle">
+            <use href="#lg-h" /></svg
+        ></a>
+        <nav id="nav">
+          <a href="#home" data-r="home">Home</a
+          ><a href="#shop" data-r="shop">Shop</a
+          ><a href="#over-ons" data-r="over-ons">Over ons</a
+          ><a href="#contact" data-r="contact">Contact</a>
+        </nav>
+        <div class="ic">
+          <button
+            class="cart"
+            id="th"
+            aria-label="Wissel tussen donkere en lichte modus"
+            onclick="tgl()"
+          ></button
+          ><button
+            class="cart"
+            aria-label="Winkelwagen"
+            onclick="location.hash = 'winkelwagen'"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 8h14l-1 12H6L5 8z" />
+              <path d="M9 8V6a3 3 0 016 0v2" /></svg
+            ><b id="cnt" hidden>0</b>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="app"></main>
+    <div
+      id="toast"
+      role="status"
+      style="
+        position: fixed;
+        bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--ink);
+        color: var(--bg);
+        padding: 14px 26px;
+        border-radius: 999px;
+        font-size: 14px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s;
+        z-index: 50;
+      "
+    ></div>
+    <footer>
+      <div class="w">
+        <div class="ft">
+          <div>
+            <svg class="lgo-p" role="img" aria-label="L’ombrelle paraplus">
+              <use href="#lg-p" />
+            </svg>
+            <p style="margin-top: 20px; max-width: 380px">
+              Pocketparaplu’s die je overal mee naartoe neemt. Klein, praktisch
+              en altijd elegant, voor wie de regen met stijl tegemoet gaat.
+            </p>
+            <span class="lab">Gratis verzending · NL &amp; BE</span>
+          </div>
+          <div>
+            <span class="lab">Shop</span><a href="#shop">De collectie</a
+            ><a href="#product">Pocketparaplu</a
+            ><a href="#winkelwagen">Winkelwagen</a>
+          </div>
+          <div>
+            <span class="lab">Informatie</span><a href="#over-ons">Over ons</a
+            ><a href="#service">Verzending &amp; retour</a
+            ><a href="#contact">Contact</a>
+          </div>
+          <div>
+            <span class="lab">Contact</span
+            ><a href="#contact">bonjour@lombrelle.com</a
+            ><span class="i">Verzonden binnen 1–2 werkdagen</span
+            ><span class="i">Compact en altijd bij de hand</span>
+          </div>
+        </div>
+        <div class="cp">
+          <span
+            >© 2026 L’ombrelle ·
+            <a href="#admin" style="display: inline">Beheer</a></span
+          ><span>Altijd droog, altijd dichtbij</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const P = [
+        { id: "creme", n: "Crème", c: "#efe6d8", i: "img/creme.jpg" },
+        { id: "sable", n: "Sable", c: "#d9c4a1", i: "img/sable.jpg" },
+        { id: "rose", n: "Rose poudré", c: "#e8c9c9", i: "img/rose.jpg" },
+        { id: "beurre", n: "Beurre", c: "#f1dc94", i: "img/beurre.jpg" },
+      ];
+      const $ = (s) => document.querySelector(s),
+        eur = (n) => "€" + n.toFixed(2).replace(".", ",");
+      let PR = 15,
+        sel = "creme",
+        q = 1,
+        done = null,
+        sb = null,
+        authed = false,
+        adm = false,
+        cfg = {},
+        tab = "p",
+        ords = [],
+        msgs = [];
+      const ld = (k, d) => {
+          try {
+            return JSON.parse(localStorage.getItem(k)) || d;
+          } catch (e) {
+            return d;
+          }
+        },
+        sv = (k, v) => {
+          try {
+            localStorage.setItem(k, JSON.stringify(v));
+          } catch (e) {}
+        };
+      let cart = ld("lo_cart", {});
+      const cnt = () => Object.values(cart).reduce((a, b) => a + b, 0);
+      function badge() {
+        const n = cnt(),
+          b = $("#cnt");
+        b.hidden = !n;
+        b.textContent = n;
+      }
+      P.forEach((p) => (p.b = p.n));
+      const LG2 =
+        '<svg class="lgo-s" role="img" aria-label="L’ombrelle paraplus"><use href="#lg-s"/></svg>';
+      const pd = (id) => P.find((p) => p.id === id),
+        V = () => P.filter((p) => !p.off),
+        loc = () => (location.hash || "#home").slice(1);
+      const esc = (s) =>
+        String(s ?? "").replace(
+          /[&<>"']/g,
+          (c) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[c],
+        );
+      function apply() {
+        const b = $("#bn");
+        b.hidden = !cfg.banner;
+        b.textContent = cfg.banner || "";
+      }
+      function flash(t) {
+        const e = $("#toast");
+        e.textContent = t;
+        e.style.opacity = 1;
+        clearTimeout(flash.t);
+        flash.t = setTimeout(() => (e.style.opacity = 0), 3200);
+      }
+      const bg = (i) =>
+        `style="background:url('${i}') center/cover ${(P.find((p) => p.i === i) || {}).c || "#e6dfd5"}"`;
+      const head = (l, t, s) =>
+        `<section class="sec"><div class="w"><span class="lab">${l}</span><h1>${t}</h1>${s ? `<p style="max-width:560px;margin-top:30px;font-size:18px">${s}</p>` : ""}</div></section>`;
+      const R = {
+        home: () => `<section class="hero"><div class="tx"><span class="lab" style="display:flex;gap:16px;align-items:center"><i style="width:60px;height:1px;background:var(--acc)"></i>Pocketparaplu’s · altijd bij de hand</span><h1>Altijd droog,<br>altijd <em style="font-style:italic">dichtbij.</em></h1><p style="font-size:18px;margin:30px 0 36px;max-width:440px">${esc(cfg.hero ?? "Jouw stijlvolle bescherming tegen de regen. Klein, praktisch en altijd elegant.")}</p><a class="btn" href="#product">Shop nu — ${eur(PR)} →</a> <a class="link" style="margin-left:24px" href="#over-ons">Ons verhaal</a><div class="dots">${V()
+          .map((p) => `<i style="background:${p.c}"></i>`)
+          .join(
+            "",
+          )}<span class="lab" style="margin:0 0 0 8px">Vier pasteltinten</span></div></div><div class="im" ${bg(P[3].i)}><span class="pill">${eur(PR)} · Gratis verzending</span></div></section>
 <section class="sec"><div class="trust"><span>Gratis verzending, altijd</span><span>Verzonden binnen 1–2 werkdagen</span><span>Klein, compact, altijd mee</span></div></section>
 <section class="sec"><div class="w"><span class="lab">Vier tinten</span><h2 style="margin-bottom:44px">Kies de tint die bij je tas past.</h2><div class="grid4">${cards()}</div></div></section>
 <section class="sec alt"><div class="w"><span class="lab">Waarom L’ombrelle</span><h2>Vier redenen om hem nooit meer thuis te laten.</h2><div class="why"><div><span class="n">01</span><h3>Compact en makkelijk mee te nemen</h3><p>Past in elke handtas, jaszak of fietstas. Je merkt niet dat je hem bij je hebt.</p></div><div><span class="n">02</span><h3>Stijlvol en tijdloos design</h3><p>Zachte pasteltinten en een slank houten handvat dat bij elke outfit past.</p></div><div><span class="n">03</span><h3>Ideaal voor onderweg</h3><p>Opent met één beweging en droogt snel — ook in de drukte van de stad.</p></div><div><span class="n">04</span><h3>Betaalbaar voor ${eur(PR)}</h3><p>De uitstraling van een luxe accessoire, zonder het luxe prijskaartje.</p></div></div></div></section>
 <section class="sec"><div class="w split"><div class="ph2">Beeld volgt</div><div><span class="lab">Het verhaal</span><h2>Functionaliteit en elegantie, in één klein gebaar.</h2><p style="margin:26px 0 30px;font-size:18px">L’ombrelle ontstond uit een eenvoudige gedachte: waarom is iets dat je elke dag bij je draagt zo vaak lelijk? Wij ontwerpen paraplu’s die je met plezier opent.</p><a class="link" href="#over-ons">Lees ons verhaal →</a></div></div></section>`,
-shop:()=>head('Shop','De collectie','Eén paraplu, vier tinten. Ontworpen om bij je tas te passen, niet om erin te verdwijnen.')+`<section class="sec"><div class="w"><div class="grid4">${cards()}</div></div></section>`,
-product:()=>{const p=pd(sel).off?(V()[0]||P[0]):pd(sel);return `<section class="sec" style="padding-top:40px"><div class="w prod"><div class="ph" ${bg(p.i)}></div><div><span class="lab">Pocketparaplu</span><h1 style="font-size:clamp(40px,6vw,64px)">L’ombrelle Pocketparaplu</h1><div class="price">${eur(PR)}</div><span class="lab">Inclusief btw · Gratis verzending</span><p style="margin:26px 0 40px">Een compacte, stijlvolle pocketparaplu die gemakkelijk in je tas past. Perfect voor onderweg en onverwachte regenbuien. Zachte pasteltinten en een slank houten handvat maken van een alledaags accessoire een klein moment van elegantie. Je paraplu komt in een bijpassend, stevig hoesje met rits, zodat hij netjes en veilig blijft tussen je spullen.</p><div style="display:flex;justify-content:space-between"><span class="lab" style="margin:0">Kleur</span><span>${esc(p.n)}</span></div><div class="sw">${V().map(x=>`<button aria-label="${esc(x.n)}" class="${x.id===sel?'on':''}" style="background:${x.c}" onclick="sel='${x.id}';draw()"></button>`).join('')}</div><div class="buy"><div class="qty"><button aria-label="Minder" onclick="q=Math.max(1,q-1);draw()">−</button><span>${q}</span><button aria-label="Meer" onclick="q++;draw()">+</button></div>${p.out?'<button class="btn" disabled style="opacity:.5;cursor:default">Uitverkocht</button>':'<button class="btn" onclick="add()">Toevoegen aan winkelwagen</button>'}</div><p style="margin-top:20px;font-size:15px">${p.out?'Tijdelijk uitverkocht':'Op voorraad · Verzonden binnen 1–2 werkdagen'}</p></div></div></section>`},
-'over-ons':()=>`<section class="sec"><div class="w"><span class="lab">Over L’ombrelle</span><h1>Wie zijn <em style="font-style:italic">wij</em>?</h1></div></section><section class="sec"><div class="w split"><div class="ph2">Beeld volgt</div><div><p>L’Ombrelle is de naam van onze onderneming. In het Frans betekent het “het paraplutje”, en dat past precies bij wat wij verkopen: een paraplu die je altijd bij je hebt.</p><p>Veel mensen hebben niet altijd een paraplu bij zich, omdat een gewone paraplu veel ruimte inneemt en onhandig is om mee te nemen. Daar wilden wij iets op bedenken.</p><p>Onze pocketparaplu is klein en compact, neemt weinig ruimte in beslag en is na gebruik gemakkelijk op te bergen, ook wanneer hij nog nat is. Ideaal voor onverwachte regenbuien.</p><h3 style="font-style:italic;margin-top:40px;font-size:32px">Altijd droog, altijd dichtbij.</h3></div></div></section>`,
-contact:()=>head('Contact','We horen graag van je.','Vragen over je bestelling, een kleur of een cadeau? Schrijf ons — binnen één werkdag antwoord.')+`<section class="sec"><div class="w cols" style="gap:60px"><form onsubmit="return msg(event)"><span class="lab">Stuur een bericht</span><div class="fld"><label for="n">Naam</label><input id="n" required placeholder="Je naam"></div><div class="fld"><label for="e">E-mail</label><input id="e" type="email" required placeholder="naam@voorbeeld.nl"></div><div class="fld"><label for="m">Bericht</label><textarea id="m" required placeholder="Waar kunnen we je mee helpen?"></textarea></div><button class="btn">Verstuur bericht →</button><p class="note" id="ok" style="margin-top:16px"></p></form><div><span class="lab">Direct contact</span><h3 style="font-size:34px;border-bottom:2px solid var(--line);display:inline-block">bonjour@lombrelle.com</h3><div style="border-top:1px solid var(--line);margin-top:40px;padding-top:40px"><p>Gratis verzending, altijd.</p><p>Verzending binnen 1–2 werkdagen.</p><p>Klein en compact, altijd mee te nemen.</p></div></div></div></section>
+        shop: () =>
+          head(
+            "Shop",
+            "De collectie",
+            "Eén paraplu, vier tinten. Ontworpen om bij je tas te passen, niet om erin te verdwijnen.",
+          ) +
+          `<section class="sec"><div class="w"><div class="grid4">${cards()}</div></div></section>`,
+        product: () => {
+          const p = pd(sel).off ? V()[0] || P[0] : pd(sel);
+          return `<section class="sec" style="padding-top:40px"><div class="w prod"><div class="ph" ${bg(p.i)}></div><div><span class="lab">Pocketparaplu</span><h1 style="font-size:clamp(40px,6vw,64px)">L’ombrelle Pocketparaplu</h1><div class="price">${eur(PR)}</div><span class="lab">Inclusief btw · Gratis verzending</span><p style="margin:26px 0 40px">Een compacte, stijlvolle pocketparaplu die gemakkelijk in je tas past. Perfect voor onderweg en onverwachte regenbuien. Zachte pasteltinten en een slank houten handvat maken van een alledaags accessoire een klein moment van elegantie. Je paraplu komt in een bijpassend, stevig hoesje met rits, zodat hij netjes en veilig blijft tussen je spullen.</p><div style="display:flex;justify-content:space-between"><span class="lab" style="margin:0">Kleur</span><span>${esc(p.n)}</span></div><div class="sw">${V()
+            .map(
+              (x) =>
+                `<button aria-label="${esc(x.n)}" class="${x.id === sel ? "on" : ""}" style="background:${x.c}" onclick="sel='${x.id}';draw()"></button>`,
+            )
+            .join(
+              "",
+            )}</div><div class="buy"><div class="qty"><button aria-label="Minder" onclick="q=Math.max(1,q-1);draw()">−</button><span>${q}</span><button aria-label="Meer" onclick="q++;draw()">+</button></div>${p.out ? '<button class="btn" disabled style="opacity:.5;cursor:default">Uitverkocht</button>' : '<button class="btn" onclick="add()">Toevoegen aan winkelwagen</button>'}</div><p style="margin-top:20px;font-size:15px">${p.out ? "Tijdelijk uitverkocht" : "Op voorraad · Verzonden binnen 1–2 werkdagen"}</p></div></div></section>`;
+        },
+        "over-ons": () =>
+          `<section class="sec"><div class="w"><span class="lab">Over L’ombrelle</span><h1>Wie zijn <em style="font-style:italic">wij</em>?</h1></div></section><section class="sec"><div class="w split"><div class="ph2">Beeld volgt</div><div><p>L’Ombrelle is de naam van onze onderneming. In het Frans betekent het “het paraplutje”, en dat past precies bij wat wij verkopen: een paraplu die je altijd bij je hebt.</p><p>Veel mensen hebben niet altijd een paraplu bij zich, omdat een gewone paraplu veel ruimte inneemt en onhandig is om mee te nemen. Daar wilden wij iets op bedenken.</p><p>Onze pocketparaplu is klein en compact, neemt weinig ruimte in beslag en is na gebruik gemakkelijk op te bergen, ook wanneer hij nog nat is. Ideaal voor onverwachte regenbuien.</p><h3 style="font-style:italic;margin-top:40px;font-size:32px">Altijd droog, altijd dichtbij.</h3></div></div></section>`,
+        contact: () =>
+          head(
+            "Contact",
+            "We horen graag van je.",
+            "Vragen over je bestelling, een kleur of een cadeau? Schrijf ons — binnen één werkdag antwoord.",
+          ) +
+          `<section class="sec"><div class="w cols" style="gap:60px"><form onsubmit="return msg(event)"><span class="lab">Stuur een bericht</span><div class="fld"><label for="n">Naam</label><input id="n" required placeholder="Je naam"></div><div class="fld"><label for="e">E-mail</label><input id="e" type="email" required placeholder="naam@voorbeeld.nl"></div><div class="fld"><label for="m">Bericht</label><textarea id="m" required placeholder="Waar kunnen we je mee helpen?"></textarea></div><button class="btn">Verstuur bericht →</button><p class="note" id="ok" style="margin-top:16px"></p></form><div><span class="lab">Direct contact</span><h3 style="font-size:34px;border-bottom:2px solid var(--line);display:inline-block">bonjour@lombrelle.com</h3><div style="border-top:1px solid var(--line);margin-top:40px;padding-top:40px"><p>Gratis verzending, altijd.</p><p>Verzending binnen 1–2 werkdagen.</p><p>Klein en compact, altijd mee te nemen.</p></div></div></div></section>
 <section class="sec" style="border:0"><div class="w" style="max-width:880px;margin:0"><h2 style="margin-bottom:30px">Alles wat je wilt weten.</h2><details><summary>Wanneer wordt mijn bestelling verzonden?</summary><p>Binnen 1–2 werkdagen na je bestelling. Verzending is gratis in Nederland en België.</p></details><details><summary>Kan ik een andere kleur kiezen?</summary><p>Ja, kies uit Crème, Sable, Rose poudré en Beurre op de productpagina.</p></details><details><summary>Is de paraplu geschikt als cadeau?</summary><p>Zeker. Hij komt in een bijpassend hoesje met rits en is in vier zachte tinten te krijgen.</p></details></div></section>`,
-admin:ADMIN,
-service:()=>head('Informatie','Verzending &amp; retour','Gratis verzending in Nederland en België, verzonden binnen 1–2 werkdagen.')+`<section class="sec"><div class="w" style="max-width:760px;margin:0"><h3>Verzending</h3><p style="margin:12px 0 40px">Elke bestelling wordt gratis verzonden naar adressen in Nederland en België. Je bestelling gaat binnen 1–2 werkdagen op pad.</p><h3>Retour</h3><p style="margin:12px 0 40px">Niet tevreden? Neem contact met ons op via bonjour@lombrelle.com, dan helpen we je verder.</p><a class="link" href="#contact">Contact opnemen →</a></div></section>`,
-winkelwagen:()=>{if(done)return head('Bedankt',`Je bestelling is geplaatst.`,`Ordernummer ${done}. We sturen je een bevestiging en verzenden binnen 1–2 werkdagen.`)+`<section class="sec"><div class="w"><div class="stk">${LG2}</div><br><a class="btn" href="#shop" onclick="done=null">Verder winkelen →</a></div></section>`;
-const ids=Object.keys(cart).filter(k=>cart[k]>0);if(!ids.length)return head('Winkelwagen','Je winkelwagen is leeg.','Kies een tint die bij je tas past.')+`<section class="sec"><div class="w"><a class="btn" href="#shop">Naar de collectie →</a></div></section>`;
-const tot=cnt()*PR;return `<section class="sec"><div class="w"><span class="lab">Winkelwagen</span><h1 style="margin-bottom:40px">Je winkelwagen</h1><div class="split" style="align-items:start"><div>${ids.map(id=>{const p=pd(id);return `<div class="row"><div class="t" ${bg(p.i)}></div><div><h3>Pocketparaplu</h3><small>${esc(p.n)} · ${eur(PR)}</small><button class="rm" onclick="rem('${id}')">Verwijderen</button></div><div class="qty" style="height:46px"><button aria-label="Minder" onclick="chg('${id}',-1)">−</button><span>${cart[id]}</span><button aria-label="Meer" onclick="chg('${id}',1)">+</button></div></div>`}).join('')}<div style="margin-top:20px"><div class="sum"><span>Subtotaal</span><span>${eur(tot)}</span></div><div class="sum"><span>Verzending</span><span>Gratis</span></div><div class="sum tot"><span>Totaal</span><span>${eur(tot)}</span></div></div></div>
-<form onsubmit="return order(event)"><span class="lab">Verzendgegevens</span><div class="fld"><label for="a">Naam</label><input id="a" required autocomplete="name"></div><div class="fld"><label for="b">E-mail</label><input id="b" type="email" required autocomplete="email"></div><div class="fld"><label for="c">Straat en huisnummer</label><input id="c" required autocomplete="street-address"></div><div class="cols"><div class="fld"><label for="d">Postcode</label><input id="d" required autocomplete="postal-code"></div><div class="fld"><label for="f">Plaats</label><input id="f" required autocomplete="address-level2"></div></div><div class="fld"><label for="g">Land</label><select id="g"><option>Nederland</option><option>België</option></select></div><button class="btn" style="width:100%">Bestelling plaatsen — ${eur(tot)}</button></form></div></div></section>`}};
-function cards(){return V().map(p=>`<a class="card" href="#product" onclick="sel='${p.id}'"><div class="ph" ${bg(p.i)}></div><div class="r"><span>${esc(p.n)}</span><span style="font:300 16px Arimo;color:var(--mut)">${eur(PR)}</span></div></a>`).join('')}
-function add(){cart[sel]=(cart[sel]||0)+q;sv('lo_cart',cart);q=1;badge();location.hash='winkelwagen'}
-function chg(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);if(!cart[id])delete cart[id];sv('lo_cart',cart);badge();draw()}
-function rem(id){delete cart[id];sv('lo_cart',cart);badge();draw()}
-async function order(e){e.preventDefault();if(!sb){flash('De winkel is niet verbonden. Probeer het later opnieuw.');return false}
-const items=Object.entries(cart).filter(([,v])=>v>0).map(([k,v])=>({product_id:k,quantity:v})),btn=e.target.querySelector('button');btn.disabled=true;
-const {data,error}=await sb.rpc('place_order',{p_name:$('#a').value.trim(),p_email:$('#b').value.trim(),p_street:$('#c').value.trim(),p_postcode:$('#d').value.trim(),p_city:$('#f').value.trim(),p_country:$('#g').value,p_items:items});
-btn.disabled=false;if(error){flash('Bestellen lukte niet: '+error.message);return false}
-done=data;cart={};sv('lo_cart',cart);badge();draw();scrollTo(0,0);return false}
-async function msg(e){e.preventDefault();const f=e.target;if(!sb){flash('Verzenden lukt nu niet.');return false}
-const {error}=await sb.from('messages').insert({name:$('#n').value.trim(),email:$('#e').value.trim(),body:$('#m').value.trim()});
-if(error){flash('Verzenden lukte niet. Probeer het nog een keer.');return false}
-f.reset();$('#ok').textContent='Bedankt, we antwoorden binnen één werkdag.';return false}
-function draw(){const r=(location.hash||'#home').slice(1),k=R[r]?r:'home';$('#app').innerHTML=R[k]();document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===(k==='product'?'shop':k)));badge()}
+        admin: ADMIN,
+        service: () =>
+          head(
+            "Informatie",
+            "Verzending &amp; retour",
+            "Gratis verzending in Nederland en België, verzonden binnen 1–2 werkdagen.",
+          ) +
+          `<section class="sec"><div class="w" style="max-width:760px;margin:0"><h3>Verzending</h3><p style="margin:12px 0 40px">Elke bestelling wordt gratis verzonden naar adressen in Nederland en België. Je bestelling gaat binnen 1–2 werkdagen op pad.</p><h3>Retour</h3><p style="margin:12px 0 40px">Niet tevreden? Neem contact met ons op via bonjour@lombrelle.com, dan helpen we je verder.</p><a class="link" href="#contact">Contact opnemen →</a></div></section>`,
+        winkelwagen: () => {
+          if (done)
+            return (
+              head(
+                "Bedankt",
+                `Je bestelling is geplaatst.`,
+                `Ordernummer ${done}. We sturen je een bevestiging en verzenden binnen 1–2 werkdagen.`,
+              ) +
+              `<section class="sec"><div class="w"><div class="stk">${LG2}</div><br><a class="btn" href="#shop" onclick="done=null">Verder winkelen →</a></div></section>`
+            );
+          const ids = Object.keys(cart).filter((k) => cart[k] > 0);
+          if (!ids.length)
+            return (
+              head(
+                "Winkelwagen",
+                "Je winkelwagen is leeg.",
+                "Kies een tint die bij je tas past.",
+              ) +
+              `<section class="sec"><div class="w"><a class="btn" href="#shop">Naar de collectie →</a></div></section>`
+            );
+          const tot = cnt() * PR;
+          return `<section class="sec"><div class="w"><span class="lab">Winkelwagen</span><h1 style="margin-bottom:40px">Je winkelwagen</h1><div class="split" style="align-items:start"><div>${ids
+            .map((id) => {
+              const p = pd(id);
+              return `<div class="row"><div class="t" ${bg(p.i)}></div><div><h3>Pocketparaplu</h3><small>${esc(p.n)} · ${eur(PR)}</small><button class="rm" onclick="rem('${id}')">Verwijderen</button></div><div class="qty" style="height:46px"><button aria-label="Minder" onclick="chg('${id}',-1)">−</button><span>${cart[id]}</span><button aria-label="Meer" onclick="chg('${id}',1)">+</button></div></div>`;
+            })
+            .join(
+              "",
+            )}<div style="margin-top:20px"><div class="sum"><span>Subtotaal</span><span>${eur(tot)}</span></div><div class="sum"><span>Verzending</span><span>Gratis</span></div><div class="sum tot"><span>Totaal</span><span>${eur(tot)}</span></div></div></div>
+<form onsubmit="return order(event)"><span class="lab">Verzendgegevens</span><div class="fld"><label for="a">Naam</label><input id="a" required autocomplete="name"></div><div class="fld"><label for="b">E-mail</label><input id="b" type="email" required autocomplete="email"></div><div class="fld"><label for="c">Straat en huisnummer</label><input id="c" required autocomplete="street-address"></div><div class="cols"><div class="fld"><label for="d">Postcode</label><input id="d" required autocomplete="postal-code"></div><div class="fld"><label for="f">Plaats</label><input id="f" required autocomplete="address-level2"></div></div><div class="fld"><label for="g">Land</label><select id="g"><option>Nederland</option><option>België</option></select></div><button class="btn" style="width:100%">Bestelling plaatsen — ${eur(tot)}</button></form></div></div></section>`;
+        },
+      };
+      function cards() {
+        return V()
+          .map(
+            (p) =>
+              `<a class="card" href="#product" onclick="sel='${p.id}'"><div class="ph" ${bg(p.i)}></div><div class="r"><span>${esc(p.n)}</span><span style="font:300 16px Arimo;color:var(--mut)">${eur(PR)}</span></div></a>`,
+          )
+          .join("");
+      }
+      function add() {
+        cart[sel] = (cart[sel] || 0) + q;
+        sv("lo_cart", cart);
+        q = 1;
+        badge();
+        location.hash = "winkelwagen";
+      }
+      function chg(id, d) {
+        cart[id] = Math.max(0, (cart[id] || 0) + d);
+        if (!cart[id]) delete cart[id];
+        sv("lo_cart", cart);
+        badge();
+        draw();
+      }
+      function rem(id) {
+        delete cart[id];
+        sv("lo_cart", cart);
+        badge();
+        draw();
+      }
+      async function order(e) {
+        e.preventDefault();
+        if (!sb) {
+          flash("De winkel is niet verbonden. Probeer het later opnieuw.");
+          return false;
+        }
+        const items = Object.entries(cart)
+            .filter(([, v]) => v > 0)
+            .map(([k, v]) => ({ product_id: k, quantity: v })),
+          btn = e.target.querySelector("button");
+        btn.disabled = true;
+        const { data, error } = await sb.rpc("place_order", {
+          p_name: $("#a").value.trim(),
+          p_email: $("#b").value.trim(),
+          p_street: $("#c").value.trim(),
+          p_postcode: $("#d").value.trim(),
+          p_city: $("#f").value.trim(),
+          p_country: $("#g").value,
+          p_items: items,
+        });
+        btn.disabled = false;
+        if (error) {
+          flash("Bestellen lukte niet: " + error.message);
+          return false;
+        }
+        done = data;
+        cart = {};
+        sv("lo_cart", cart);
+        badge();
+        draw();
+        scrollTo(0, 0);
+        return false;
+      }
+      async function msg(e) {
+        e.preventDefault();
+        const f = e.target;
+        if (!sb) {
+          flash("Verzenden lukt nu niet.");
+          return false;
+        }
+        const { error } = await sb.from("messages").insert({
+          name: $("#n").value.trim(),
+          email: $("#e").value.trim(),
+          body: $("#m").value.trim(),
+        });
+        if (error) {
+          flash("Verzenden lukte niet. Probeer het nog een keer.");
+          return false;
+        }
+        f.reset();
+        $("#ok").textContent = "Bedankt, we antwoorden binnen één werkdag.";
+        return false;
+      }
+      function draw() {
+        const r = (location.hash || "#home").slice(1),
+          k = R[r] ? r : "home";
+        $("#app").innerHTML = R[k]();
+        document
+          .querySelectorAll("nav a")
+          .forEach((a) =>
+            a.classList.toggle(
+              "on",
+              a.dataset.r === (k === "product" ? "shop" : k),
+            ),
+          );
+        badge();
+      }
 
-async function loadShop(){if(!sb)return;
-const [p,s]=await Promise.all([sb.from('products').select('*').order('sort'),sb.from('site_settings').select('*')]);
-if(p.data&&p.data.length){P.forEach(x=>{const r=p.data.find(d=>d.id===x.id);if(r){x.n=r.name;x.off=!r.visible;x.out=!r.in_stock}});PR=(p.data[0].price_cents||1500)/100}
-if(s.data){cfg={};s.data.forEach(r=>{cfg[r.key==='hero_text'?'hero':r.key]=r.value})}
-apply();draw()}
-async function setUser(sess){authed=!!sess;adm=false;if(sess){const {data}=await sb.from('admins').select('user_id').maybeSingle();adm=!!data;if(adm)await loadAdmin()}if(loc()==='admin')draw()}
-async function loadAdmin(){const [o,m]=await Promise.all([sb.from('orders').select('*, order_items(product_id, quantity)').order('created_at',{ascending:false}),sb.from('messages').select('*').order('created_at',{ascending:false})]);ords=o.data||[];msgs=m.data||[]}
-async function login(e){e.preventDefault();const {error}=await sb.auth.signInWithPassword({email:$('#le').value.trim(),password:$('#lp').value});if(error)flash('Inloggen mislukt. Controleer je e-mail en wachtwoord.');return false}
-async function logout(){await sb.auth.signOut()}
-function ADMIN(){
-if(!sb)return head('Beheer','Niet verbonden.','De site kan de database nu niet bereiken.');
-if(!authed)return head('Beheer','Inloggen','Log in om je webshop bij te werken.')+`<section class="sec"><div class="w" style="max-width:480px;margin:0"><form onsubmit="return login(event)"><div class="fld"><label for="le">E-mail</label><input id="le" type="email" required autocomplete="username"></div><div class="fld"><label for="lp">Wachtwoord</label><input id="lp" type="password" required autocomplete="current-password"></div><button class="btn">Inloggen</button></form></div></section>`;
-if(!adm)return head('Beheer','Geen toegang.','Dit account is geen beheerder van de webshop.')+`<section class="sec"><div class="w"><button class="btn" onclick="logout()">Uitloggen</button></div></section>`;
-const tb=[['p','Producten'],['t','Teksten'],['o','Bestellingen'],['m','Berichten']],nw=ords.filter(o=>o.status!=='verzonden').length;
-const sb_=`<button class="btn" style="margin-top:30px" onclick="save()">Opslaan</button>`,dt=x=>new Date(x).toLocaleDateString('nl-NL');let b='';
-if(tab==='p')b=`<p>Pas de prijs, namen en voorraad aan en klik daarna op Opslaan.</p><div class="fld" style="max-width:280px;margin-top:20px"><label for="pr">Prijs per paraplu (€)</label><input id="pr" type="number" step="0.5" min="0" value="${PR}"></div>`+P.map(p=>`<div class="r2"><div class="fld" style="margin:0"><label for="n_${p.id}">Naam van de kleur</label><input id="n_${p.id}" value="${esc(p.n)}"></div><label class="chk"><input type="checkbox" id="v_${p.id}" ${p.off?'':'checked'}>Zichtbaar</label><label class="chk"><input type="checkbox" id="s_${p.id}" ${p.out?'':'checked'}>Op voorraad</label></div>`).join('')+sb_;
-else if(tab==='t')b=`<div class="fld"><label for="h">Tekst onder de grote kop op de homepage</label><textarea id="h">${esc(cfg.hero??'Jouw stijlvolle bescherming tegen de regen. Klein, praktisch en altijd elegant.')}</textarea></div><div class="fld"><label for="bn2">Mededeling bovenaan de site (leeg laten = geen mededeling)</label><input id="bn2" value="${esc(cfg.banner||'')}" placeholder="Bijvoorbeeld: Gratis verzending deze week"></div>`+sb_;
-else if(tab==='o')b=ords.length?ords.map(o=>`<div class="box"><b>${esc(o.order_number)}</b> · ${esc(o.name)} · ${eur((Number(o.total_cents)||0)/100)} · ${dt(o.created_at)}<br>${esc(o.email)}<br>${esc(o.street+', '+o.postcode+' '+o.city+', '+o.country)}<br>${(o.order_items||[]).map(i=>esc(i.quantity)+'× '+esc(pd(i.product_id)?pd(i.product_id).n:i.product_id)).join(', ')}<br><button class="pl" onclick="stat('${esc(o.id)}',${o.status==='verzonden'?0:1})">${o.status==='verzonden'?'Verzonden ✓ (ongedaan maken)':'Markeer als verzonden'}</button></div>`).join(''):'<p>Nog geen bestellingen.</p>';
-else b=msgs.length?msgs.map(m=>`<div class="box"><b>${esc(m.name)}</b> · ${esc(m.email)} · ${dt(m.created_at)}<br>${esc(m.body)}<br><button class="pl" onclick="del('${esc(m.id)}')">Verwijderen</button></div>`).join(''):'<p>Nog geen berichten.</p>';
-return `<section class="sec"><div class="w" style="max-width:860px"><svg class="lgo-a" role="img" aria-label="L’ombrelle app-icoon"><use href="#lg-a"/></svg><span class="lab">Beheer</span><h1 style="font-size:clamp(40px,6vw,64px)">Je webshop bijwerken</h1><div class="tabs">${tb.map(([k,l])=>`<button class="pl ${k===tab?'on':''}" onclick="tab='${k}';loadAdmin().then(draw)">${l}${k==='o'&&nw?' ('+nw+')':''}</button>`).join('')}<button class="pl" onclick="logout()">Uitloggen</button></div>${b}</div></section>`}
-async function save(){let err=null;
-if($('#pr')){const pc=Math.round((parseFloat($('#pr').value)||PR)*100);const rows=P.map((p,i)=>({id:p.id,name:$('#n_'+p.id).value.trim()||p.b,color_hex:p.c,price_cents:pc,in_stock:$('#s_'+p.id).checked,visible:$('#v_'+p.id).checked,sort:i+1}));({error:err}=await sb.from('products').upsert(rows))}
-if(!err&&$('#h')){({error:err}=await sb.from('site_settings').upsert([{key:'hero_text',value:$('#h').value.trim()},{key:'banner',value:$('#bn2').value.trim()}]))}
-if(err){flash('Opslaan lukte niet. Probeer het nog een keer.');return}
-await loadShop();flash('Opgeslagen ✓ De site is bijgewerkt.')}
-async function stat(id,v){const {error}=await sb.from('orders').update({status:v?'verzonden':'nieuw'}).eq('id',id);if(error)flash('Bijwerken lukte niet.');await loadAdmin();draw()}
-async function del(id){if(!confirm('Dit bericht verwijderen?'))return;const {error}=await sb.from('messages').delete().eq('id',id);if(error)flash('Verwijderen lukte niet.');await loadAdmin();draw()}
-const S=p=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`,root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
-const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':mq.matches;
-function icon(){const d=isDark(),t=$('#th');t.innerHTML=d?S('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'):S('<path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/>');t.title=d?'Lichte modus':'Donkere modus'}
-function tgl(){root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('lo_theme',root.dataset.theme)}catch(e){}icon()}
-try{const t=localStorage.getItem('lo_theme');if(t)root.dataset.theme=t}catch(e){}
-mq.addEventListener&&mq.addEventListener('change',icon);
-addEventListener('hashchange',()=>{draw();scrollTo(0,0)});icon();draw();
-try{if(window.supabase&&window.SUPABASE_URL){sb=supabase.createClient(window.SUPABASE_URL,window.SUPABASE_KEY);sb.auth.onAuthStateChange((_e,s)=>{setTimeout(()=>setUser(s),0)});loadShop()}}catch(e){}
-</script></body></html>
+      async function loadShop() {
+        if (!sb) return;
+        const [p, s] = await Promise.all([
+          sb.from("products").select("*").order("sort"),
+          sb.from("site_settings").select("*"),
+        ]);
+        if (p.data && p.data.length) {
+          P.forEach((x) => {
+            const r = p.data.find((d) => d.id === x.id);
+            if (r) {
+              x.n = r.name;
+              x.off = !r.visible;
+              x.out = !r.in_stock;
+            }
+          });
+          PR = (p.data[0].price_cents || 1500) / 100;
+        }
+        if (s.data) {
+          cfg = {};
+          s.data.forEach((r) => {
+            cfg[r.key === "hero_text" ? "hero" : r.key] = r.value;
+          });
+        }
+        apply();
+        draw();
+      }
+      async function setUser(sess) {
+        authed = !!sess;
+        adm = false;
+        if (sess) {
+          const { data } = await sb
+            .from("admins")
+            .select("user_id")
+            .maybeSingle();
+          adm = !!data;
+          if (adm) await loadAdmin();
+        }
+        if (loc() === "admin") draw();
+      }
+      async function loadAdmin() {
+        const [o, m] = await Promise.all([
+          sb
+            .from("orders")
+            .select("*, order_items(product_id, quantity)")
+            .order("created_at", { ascending: false }),
+          sb
+            .from("messages")
+            .select("*")
+            .order("created_at", { ascending: false }),
+        ]);
+        ords = o.data || [];
+        msgs = m.data || [];
+      }
+      async function login(e) {
+        e.preventDefault();
+        const { error } = await sb.auth.signInWithPassword({
+          email: $("#le").value.trim(),
+          password: $("#lp").value,
+        });
+        if (error)
+          flash("Inloggen mislukt. Controleer je e-mail en wachtwoord.");
+        return false;
+      }
+      async function logout() {
+        await sb.auth.signOut();
+      }
+      function ADMIN() {
+        if (!sb)
+          return head(
+            "Beheer",
+            "Niet verbonden.",
+            "De site kan de database nu niet bereiken.",
+          );
+        if (!authed)
+          return (
+            head("Beheer", "Inloggen", "Log in om je webshop bij te werken.") +
+            `<section class="sec"><div class="w" style="max-width:480px;margin:0"><form onsubmit="return login(event)"><div class="fld"><label for="le">E-mail</label><input id="le" type="email" required autocomplete="username"></div><div class="fld"><label for="lp">Wachtwoord</label><input id="lp" type="password" required autocomplete="current-password"></div><button class="btn">Inloggen</button></form></div></section>`
+          );
+        if (!adm)
+          return (
+            head(
+              "Beheer",
+              "Geen toegang.",
+              "Dit account is geen beheerder van de webshop.",
+            ) +
+            `<section class="sec"><div class="w"><button class="btn" onclick="logout()">Uitloggen</button></div></section>`
+          );
+        const tb = [
+            ["p", "Producten"],
+            ["t", "Teksten"],
+            ["o", "Bestellingen"],
+            ["m", "Berichten"],
+          ],
+          nw = ords.filter((o) => o.status !== "verzonden").length;
+        const sb_ = `<button class="btn" style="margin-top:30px" onclick="save()">Opslaan</button>`,
+          dt = (x) => new Date(x).toLocaleDateString("nl-NL");
+        let b = "";
+        if (tab === "p")
+          b =
+            `<p>Pas de prijs, namen en voorraad aan en klik daarna op Opslaan.</p><div class="fld" style="max-width:280px;margin-top:20px"><label for="pr">Prijs per paraplu (€)</label><input id="pr" type="number" step="0.5" min="0" value="${PR}"></div>` +
+            P.map(
+              (p) =>
+                `<div class="r2"><div class="fld" style="margin:0"><label for="n_${p.id}">Naam van de kleur</label><input id="n_${p.id}" value="${esc(p.n)}"></div><label class="chk"><input type="checkbox" id="v_${p.id}" ${p.off ? "" : "checked"}>Zichtbaar</label><label class="chk"><input type="checkbox" id="s_${p.id}" ${p.out ? "" : "checked"}>Op voorraad</label></div>`,
+            ).join("") +
+            sb_;
+        else if (tab === "t")
+          b =
+            `<div class="fld"><label for="h">Tekst onder de grote kop op de homepage</label><textarea id="h">${esc(cfg.hero ?? "Jouw stijlvolle bescherming tegen de regen. Klein, praktisch en altijd elegant.")}</textarea></div><div class="fld"><label for="bn2">Mededeling bovenaan de site (leeg laten = geen mededeling)</label><input id="bn2" value="${esc(cfg.banner || "")}" placeholder="Bijvoorbeeld: Gratis verzending deze week"></div>` +
+            sb_;
+        else if (tab === "o")
+          b = ords.length
+            ? ords
+                .map(
+                  (o) =>
+                    `<div class="box"><b>${esc(o.order_number)}</b> · ${esc(o.name)} · ${eur((Number(o.total_cents) || 0) / 100)} · ${dt(o.created_at)}<br>${esc(o.email)}<br>${esc(o.street + ", " + o.postcode + " " + o.city + ", " + o.country)}<br>${(o.order_items || []).map((i) => esc(i.quantity) + "× " + esc(pd(i.product_id) ? pd(i.product_id).n : i.product_id)).join(", ")}<br><button class="pl" onclick="stat('${esc(o.id)}',${o.status === "verzonden" ? 0 : 1})">${o.status === "verzonden" ? "Verzonden ✓ (ongedaan maken)" : "Markeer als verzonden"}</button></div>`,
+                )
+                .join("")
+            : "<p>Nog geen bestellingen.</p>";
+        else
+          b = msgs.length
+            ? msgs
+                .map(
+                  (m) =>
+                    `<div class="box"><b>${esc(m.name)}</b> · ${esc(m.email)} · ${dt(m.created_at)}<br>${esc(m.body)}<br><button class="pl" onclick="del('${esc(m.id)}')">Verwijderen</button></div>`,
+                )
+                .join("")
+            : "<p>Nog geen berichten.</p>";
+        return `<section class="sec"><div class="w" style="max-width:860px"><svg class="lgo-a" role="img" aria-label="L’ombrelle app-icoon"><use href="#lg-a"/></svg><span class="lab">Beheer</span><h1 style="font-size:clamp(40px,6vw,64px)">Je webshop bijwerken</h1><div class="tabs">${tb.map(([k, l]) => `<button class="pl ${k === tab ? "on" : ""}" onclick="tab='${k}';loadAdmin().then(draw)">${l}${k === "o" && nw ? " (" + nw + ")" : ""}</button>`).join("")}<button class="pl" onclick="logout()">Uitloggen</button></div>${b}</div></section>`;
+      }
+      async function save() {
+        let err = null;
+        if ($("#pr")) {
+          const pc = Math.round((parseFloat($("#pr").value) || PR) * 100);
+          const rows = P.map((p, i) => ({
+            id: p.id,
+            name: $("#n_" + p.id).value.trim() || p.b,
+            color_hex: p.c,
+            price_cents: pc,
+            in_stock: $("#s_" + p.id).checked,
+            visible: $("#v_" + p.id).checked,
+            sort: i + 1,
+          }));
+          ({ error: err } = await sb.from("products").upsert(rows));
+        }
+        if (!err && $("#h")) {
+          ({ error: err } = await sb.from("site_settings").upsert([
+            { key: "hero_text", value: $("#h").value.trim() },
+            { key: "banner", value: $("#bn2").value.trim() },
+          ]));
+        }
+        if (err) {
+          flash("Opslaan lukte niet. Probeer het nog een keer.");
+          return;
+        }
+        await loadShop();
+        flash("Opgeslagen ✓ De site is bijgewerkt.");
+      }
+      async function stat(id, v) {
+        const { error } = await sb
+          .from("orders")
+          .update({ status: v ? "verzonden" : "nieuw" })
+          .eq("id", id);
+        if (error) flash("Bijwerken lukte niet.");
+        await loadAdmin();
+        draw();
+      }
+      async function del(id) {
+        if (!confirm("Dit bericht verwijderen?")) return;
+        const { error } = await sb.from("messages").delete().eq("id", id);
+        if (error) flash("Verwijderen lukte niet.");
+        await loadAdmin();
+        draw();
+      }
+      const S = (p) =>
+          `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`,
+        root = document.documentElement,
+        mq = matchMedia("(prefers-color-scheme: dark)");
+      const isDark = () =>
+        root.dataset.theme ? root.dataset.theme === "dark" : mq.matches;
+      function icon() {
+        const d = isDark(),
+          t = $("#th");
+        t.innerHTML = d
+          ? S(
+              '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+            )
+          : S('<path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/>');
+        t.title = d ? "Lichte modus" : "Donkere modus";
+      }
+      function tgl() {
+        root.dataset.theme = isDark() ? "light" : "dark";
+        try {
+          localStorage.setItem("lo_theme", root.dataset.theme);
+        } catch (e) {}
+        icon();
+      }
+      try {
+        const t = localStorage.getItem("lo_theme");
+        if (t) root.dataset.theme = t;
+      } catch (e) {}
+      mq.addEventListener && mq.addEventListener("change", icon);
+      addEventListener("hashchange", () => {
+        draw();
+        scrollTo(0, 0);
+      });
+      icon();
+      draw();
+      try {
+        if (window.supabase && window.SUPABASE_URL) {
+          sb = supabase.createClient(window.SUPABASE_URL, window.SUPABASE_KEY);
+          sb.auth.onAuthStateChange((_e, s) => {
+            setTimeout(() => setUser(s), 0);
+          });
+          loadShop();
+        }
+      } catch (e) {}
+    </script>
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/<unique-path>/script.js"></script>
+  </body>
+</html>
