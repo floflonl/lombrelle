@@ -24,3 +24,7 @@ git push -u origin main
 
 `config.js` bevat alleen de publieke projectsleutel. Geheime sleutels (service_role) horen hier nooit in.
 `supabase/schema.sql` is de database die al op het project staat.
+
+## Huisstijl
+`brand/` bevat de logo's als SVG (hoofdlogo, horizontaal, sticker, app-icoon), rechtstreeks uit het Figma-bestand.
+De site gebruikt dezelfde paden inline, dus de logo's blijven scherp en passen zich aan de lichte en donkere modus aan.
